@@ -1,0 +1,1308 @@
+[
+  {
+    "name": "SpaceX",
+    "path": "images/companies/spacex.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SpaceX_logo_black.svg",
+    "viewBox": "0 0 400 50",
+    "width": null,
+    "height": null,
+    "variant": "Original brand mark on transparent background, suitable on white",
+    "bytes": 1211
+  },
+  {
+    "name": "Ford",
+    "path": "images/companies/ford.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ford_logo_flat.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ford_logo_flat.svg",
+    "viewBox": "0 0 264.58333 95.227339",
+    "width": "1000",
+    "height": "359.91382",
+    "variant": "Original brand mark on transparent background, suitable on white",
+    "bytes": 10048
+  },
+  {
+    "name": "TikTok",
+    "path": "images/companies/tiktok.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TikTok_logo.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/TikTok_logo.svg",
+    "viewBox": "0 0 1000 291.379",
+    "width": "500px",
+    "height": "145.6895px",
+    "variant": "Original brand mark on transparent background, suitable on white",
+    "bytes": 3945
+  },
+  {
+    "name": "Tesla",
+    "path": "images/companies/tesla.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg",
+    "viewBox": "0 0 278.67201 360.43799",
+    "width": "278.672",
+    "height": "360.43799",
+    "variant": "Original brand mark on transparent background, suitable on white",
+    "bytes": 2521
+  },
+  {
+    "name": "Accenture",
+    "path": "images/companies/accenture.png",
+    "sourcePage": "https://www.accenture.com/us-en",
+    "assetUrl": "https://cdn.cookielaw.org/logos/2396a178-b290-4b3f-bf3f-5be727810e2a/7a38bda8-6d4e-4612-9fa8-0ba8399cfbbd/1597e0af-3a87-4e09-81a7-55cbdff351d4/Acc-Logo-Black-Purple_v2_final_trans.png",
+    "width": 200,
+    "height": 53,
+    "variant": "Black and purple wordmark; image URL in official Organization structured metadata",
+    "bytes": 7052
+  },
+  {
+    "name": "Jane Street",
+    "path": "images/companies/jane-street.svg",
+    "source_page": "https://www.janestreet.com/",
+    "asset_url": "https://www.janestreet.com/assets/logo_horizontal-16929188a56384c8e77bea91967c4553146ed7293f60a8f4f2ab6a06187881ce.svg",
+    "dimensions": {
+      "width": "181",
+      "height": "49",
+      "viewBox": "0 0 181 49"
+    },
+    "variant": "Official black horizontal wordmark",
+    "bytes": 6735
+  },
+  {
+    "name": "Walleye",
+    "path": "images/companies/walleye.svg",
+    "source_page": "https://walleyecapital.com/",
+    "asset_url": "https://walleyecapital.com/i/svg/logo_walleye_color.svg",
+    "dimensions": {
+      "width": "317",
+      "height": "83.01",
+      "viewBox": "0 0 317 83.01"
+    },
+    "variant": "Official color Walleye Capital lockup",
+    "bytes": 5026
+  },
+  {
+    "name": "Bank of America",
+    "path": "images/companies/bank-of-america.png",
+    "source_page": "https://www.bankofamerica.com/",
+    "asset_url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/Logos/en_US/logos/bac-logo-v2.png",
+    "dimensions": {
+      "width": 360,
+      "height": 36
+    },
+    "variant": "Official blue wordmark with red and blue flagscape",
+    "bytes": 24976
+  },
+  {
+    "name": "BlackRock",
+    "path": "images/companies/blackrock.svg",
+    "source_page": "https://www.blackrock.com/corporate",
+    "asset_url": "https://www.blackrock.com/corporate (inline navigation SVG)",
+    "dimensions": {
+      "width": "155",
+      "height": "23",
+      "viewBox": "0 0 155 23"
+    },
+    "variant": "Official black navigation wordmark, exact inline SVG extraction",
+    "bytes": 5024
+  },
+  {
+    "name": "BCG",
+    "path": "images/companies/bcg.png",
+    "source_page": "https://www.bcg.com/bcg/logo",
+    "asset_url": "https://boston-consulting-group-brightspot.s3.amazonaws.com/b5/e9/4de897a34b99aa2b4a438bbe7517/bcg-monogram-rgb-logogreen.png",
+    "dimensions": {
+      "width": 3232,
+      "height": 1308
+    },
+    "variant": "Official current green BCG monogram",
+    "bytes": 64692
+  },
+  {
+    "name": "Voleon",
+    "path": "images/companies/voleon.png",
+    "sourcePage": "https://voleon.com/",
+    "sourceAsset": "https://voleon.com/assets/site-images/tvglogo-300x140.png",
+    "width": 300,
+    "height": 140,
+    "variant": "Official black wordmark on transparent background"
+  },
+  {
+    "name": "One Robot",
+    "path": "images/companies/one-robot.png",
+    "sourcePage": "https://www.onerobot.io/",
+    "sourceAsset": "https://www.onerobot.io/one-robot-logo.png",
+    "width": 1024,
+    "height": 1024,
+    "variant": "Official black 1r icon on white"
+  },
+  {
+    "name": "CMU Robotics Institute",
+    "path": "images/companies/cmu-ri.png",
+    "sourcePage": "https://www.ri.cmu.edu/",
+    "sourceAsset": "https://www.ri.cmu.edu/site-images/footer-logo.png",
+    "width": 220,
+    "height": 220,
+    "variant": "Official white RI mark on CMU red"
+  },
+  {
+    "name": "CMU LTI",
+    "path": "images/companies/cmu-lti.png",
+    "sourcePage": "https://lti.cmu.edu/",
+    "sourceAsset": "https://lti.cmu.edu/site-images/lti-logo-stacked.png",
+    "width": 792,
+    "height": 223,
+    "variant": "Official current white stacked LTI wordmark on transparent background; needs dark/ink tile; brand-download page redirects to logo-files in a loop"
+  },
+  {
+    "name": "Google",
+    "path": "images/companies/google.svg",
+    "sourcePage": "https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/",
+    "assetUrl": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
+    "width": 74,
+    "height": 24,
+    "variant": "Unmodified full-color official Google wordmark"
+  },
+  {
+    "name": "JPMorgan Chase",
+    "path": "images/companies/jpmorgan-chase.svg",
+    "logo": "jpmorgan-chase.svg",
+    "sourcePage": "https://www.jpmorganchase.com/",
+    "assetUrl": "https://www.jpmorganchase.com/content/dam/jpmorganchase/images/logos/jpmc-logo.svg",
+    "width": 1000,
+    "height": 141.83,
+    "tone": "wide",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 7665
+  },
+  {
+    "name": "First National Bank (FNB)",
+    "path": "images/companies/fnb.svg",
+    "logo": "fnb.svg",
+    "sourcePage": "https://www.fnb-online.com/",
+    "assetUrl": "https://www.fnb-online.com/-/media/fnbonline/images/feature/identity/fnb-logo-wide-svg.svg",
+    "width": 2075.15,
+    "height": 360,
+    "tone": "wide",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 20373
+  },
+  {
+    "name": "Crusoe",
+    "path": "images/companies/crusoe.svg",
+    "logo": "crusoe.svg",
+    "sourcePage": "https://www.crusoe.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/6855c1aa175582ee23e0aa19/68762899486863fd46acd673_logo-footer.svg",
+    "width": 465,
+    "height": 111,
+    "tone": "reverse",
+    "categories": [
+      "Tech",
+      "Engineering"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 17227
+  },
+  {
+    "name": "Econic Partners",
+    "path": "images/companies/econic-partners.svg",
+    "logo": "econic-partners.svg",
+    "sourcePage": "https://econicpartners.com/",
+    "assetUrl": "https://econicpartners.com/wp-content/themes/econic/assets/images/logo-dark-desktop.svg",
+    "width": 272,
+    "height": 20,
+    "tone": "wide",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 6752
+  },
+  {
+    "name": "HCLTech",
+    "path": "images/companies/hcltech.svg",
+    "logo": "hcltech.svg",
+    "sourcePage": "https://www.hcltech.com/",
+    "assetUrl": "https://www.hcltech.com/themes/custom/hcltech/images/hcltech-logo.svg",
+    "width": 153,
+    "height": 28,
+    "tone": "wide",
+    "categories": [
+      "Tech",
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 2357
+  },
+  {
+    "name": "Fehr & Peers",
+    "path": "images/companies/fehr-peers.png",
+    "logo": "fehr-peers.png",
+    "sourcePage": "https://www.fehrandpeers.com/",
+    "assetUrl": "https://www.fehrandpeers.com/wp-content/uploads/2024/12/FPLogo_75px_2025.png",
+    "width": 319,
+    "height": 75,
+    "tone": "wide",
+    "categories": [
+      "Engineering"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 5325
+  },
+  {
+    "name": "GSK",
+    "path": "images/companies/gsk.png",
+    "logo": "gsk.png",
+    "sourcePage": "https://www.gsk.com/en-gb/",
+    "assetUrl": "https://www.gsk.com/media/0jwou3xu/gsk-logo.png",
+    "width": 106,
+    "height": 33,
+    "tone": "",
+    "categories": [
+      "Healthcare",
+      "Research"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 1583
+  },
+  {
+    "name": "Quantum Theatre",
+    "path": "images/companies/quantum-theatre.png",
+    "logo": "quantum-theatre.png",
+    "sourcePage": "https://www.quantumtheatre.com/",
+    "assetUrl": "https://www.quantumtheatre.com/wp-content/uploads/2015/03/Quantum-Logo-TW.png",
+    "width": 600,
+    "height": 100,
+    "tone": "wide",
+    "categories": [
+      "Arts"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 4699
+  },
+  {
+    "name": "KPMG",
+    "path": "images/companies/kpmg.svg",
+    "logo": "kpmg.svg",
+    "sourcePage": "https://kpmg.com/xx/en.html",
+    "assetUrl": "https://kpmg.com/content/dam/kpmgsites/uk/images/logo.svg",
+    "width": 77,
+    "height": 30,
+    "tone": "wide",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 5780
+  },
+  {
+    "name": "Black & Veatch",
+    "path": "images/companies/black-veatch.svg",
+    "logo": "black-veatch.svg",
+    "sourcePage": "https://www.bv.com/en-US",
+    "assetUrl": "https://images.ctfassets.net/ra4n3chqj29u/1gMWa7odG5mMW4bUrqkcvY/8ca2bb84a88a40eead30e0ce325ba101/black-veatch-logo-blue-black2.svg",
+    "width": 228,
+    "height": 40,
+    "tone": "wide",
+    "categories": [
+      "Engineering"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 5558
+  },
+  {
+    "name": "American Express",
+    "path": "images/companies/american-express.svg",
+    "logo": "american-express.svg",
+    "sourcePage": "https://www.americanexpress.com/",
+    "assetUrl": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg",
+    "width": 45,
+    "height": 45,
+    "tone": "symbol",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 2402
+  },
+  {
+    "name": "NASA",
+    "path": "images/companies/nasa.svg",
+    "logo": "nasa.svg",
+    "sourcePage": "https://www.nasa.gov/",
+    "assetUrl": "https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg",
+    "width": 110,
+    "height": 92,
+    "tone": "symbol",
+    "categories": [
+      "Research",
+      "Engineering",
+      "Public Service"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 6592
+  },
+  {
+    "name": "Moody’s",
+    "path": "images/companies/moodys.svg",
+    "logo": "moodys.svg",
+    "sourcePage": "https://www.moodys.com/",
+    "assetUrl": "https://www.moodys.com/web/en/us/v3/images/header/v3-header-logo.svg",
+    "width": 166,
+    "height": 34,
+    "tone": "reverse",
+    "categories": [
+      "Business"
+    ],
+    "variant": "Official white horizontal wordmark; display on ink tile",
+    "bytes": 6622
+  },
+  {
+    "name": "SingleStore",
+    "path": "images/companies/singlestore.svg",
+    "logo": "singlestore.svg",
+    "sourcePage": "https://www.singlestore.com/",
+    "assetUrl": "https://www.singlestore.com/assets/img/brand/singlestore-logo-black-2026-12-08.svg",
+    "width": 610,
+    "height": 126,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 7004
+  },
+  {
+    "name": "Boeing",
+    "path": "images/companies/boeing.svg",
+    "logo": "boeing.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Boeing_full_logo.svg",
+    "width": 172,
+    "height": 40,
+    "tone": "wide",
+    "categories": [
+      "Engineering"
+    ],
+    "variant": "Unmodified blue full Boeing vector logo, original colors and proportions",
+    "license": "Public domain text logo (trademark applies)",
+    "author": "Boeing, Richard Burch Eiber"
+  },
+  {
+    "name": "Asymbl",
+    "path": "images/companies/asymbl.webp",
+    "logo": "asymbl.webp",
+    "sourcePage": "https://www.asymbl.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/69cb32c6c77d9230d16a831d/69d106f7172268beb1818544_Asymbl.webp",
+    "width": 189,
+    "height": 48,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "variant": "Official website logo, original colors and proportions",
+    "bytes": 1668
+  },
+  {
+    "name": "Stripe",
+    "path": "images/companies/stripe.svg",
+    "logo": "stripe.svg",
+    "sourcePage": "https://stripe.com/",
+    "assetUrl": "https://stripe.com/ (inline SVG)",
+    "width": 60,
+    "height": 25,
+    "tone": "wide",
+    "categories": [
+      "Tech",
+      "Business"
+    ],
+    "variant": "Exact inline official navigation SVG extraction; original native header text color embedded for standalone image",
+    "bytes": 1902
+  },
+  {
+    "name": "FrogHire.ai",
+    "path": "images/companies/froghire.svg",
+    "logo": "froghire.svg",
+    "sourcePage": "https://www.froghire.ai/",
+    "assetUrl": "https://www.froghire.ai/ (inline SVG)",
+    "width": 16650,
+    "height": 2930,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "variant": "Exact inline official navigation SVG extraction",
+    "bytes": 5134
+  },
+  {
+    "name": "Databricks",
+    "path": "images/companies/databricks.svg",
+    "logo": "databricks.svg",
+    "sourcePage": "https://www.databricks.com/",
+    "assetUrl": "https://www.databricks.com/ (navigation data SVG)",
+    "width": 132,
+    "height": 22,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "variant": "Exact official navigation data SVG extraction",
+    "bytes": 3668
+  },
+  {
+    "name": "Intel",
+    "path": "images/companies/intel.svg",
+    "logo": "intel.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Intel_logo_%282020%2C_dark_blue%29.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Intel_logo_%282020%2C_dark_blue%29.svg",
+    "width": 395.4,
+    "height": 155.9,
+    "categories": [
+      "Tech",
+      "Engineering"
+    ],
+    "tone": "wide",
+    "bytes": 2841,
+    "variant": "Unmodified original logo"
+  },
+  {
+    "name": "The Carlyle Group",
+    "path": "images/companies/carlyle.svg",
+    "logo": "carlyle.svg",
+    "sourcePage": "https://companieslogo.com/carlyle-group/logo/",
+    "assetUrl": "https://companieslogo.com/img/orig/CG_BIG-e33727fc.svg?t=1720244491&download=true",
+    "width": 1584,
+    "height": 199,
+    "categories": [
+      "Business"
+    ],
+    "tone": "wide",
+    "bytes": 3705,
+    "variant": "Current navy CARLYLE wordmark, exact original vector; matched to current official corporate filings"
+  },
+  {
+    "name": "Lawrence Berkeley National Laboratory",
+    "path": "images/companies/berkeley-lab.svg",
+    "logo": "berkeley-lab.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lawrence_Berkeley_National_Laboratory_logo.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lawrence_Berkeley_National_Laboratory_logo.svg",
+    "width": 366.1,
+    "height": 79,
+    "categories": [
+      "Research",
+      "Engineering"
+    ],
+    "tone": "wide",
+    "bytes": 3056,
+    "variant": "Unmodified original logo"
+  },
+  {
+    "name": "EY",
+    "path": "images/companies/ey.png",
+    "logo": "ey.png",
+    "sourcePage": "https://www.ey.com/",
+    "assetUrl": "https://www.ey.com/content/dam/ey-unified-site/site-resources/ey-com/ey-logo-footer.png",
+    "width": 171,
+    "height": 200,
+    "categories": [
+      "Business"
+    ],
+    "tone": "",
+    "bytes": 16535,
+    "variant": "Unmodified original logo"
+  },
+  {
+    "name": "Massachusetts Institute of Technology (MIT)",
+    "path": "images/companies/mit.svg",
+    "logo": "mit.svg",
+    "sourcePage": "https://www.mit.edu/",
+    "assetUrl": "https://www.mit.edu/ (inline SVG with native CSS fills)",
+    "width": 867.217,
+    "height": 200,
+    "categories": [
+      "Research"
+    ],
+    "tone": "wide",
+    "bytes": 12731,
+    "variant": "Exact official inline logo with its original CSS fills embedded; original native header text color embedded for standalone image"
+  },
+  {
+    "name": "Sweep360",
+    "path": "images/companies/sweep360.png",
+    "logo": "sweep360.png",
+    "sourcePage": "https://sweep360.ai/",
+    "assetUrl": "https://framerusercontent.com/images/v0ALEcIVq9gu0lcvIGfYAerojiA.png",
+    "width": 316,
+    "height": 316,
+    "categories": [
+      "Tech",
+      "Engineering"
+    ],
+    "tone": "symbol",
+    "variant": "Official product/company mark displayed at top of website",
+    "bytes": 14007
+  },
+  {
+    "name": "Robolink",
+    "path": "images/companies/robolink.svg",
+    "logo": "robolink.svg",
+    "sourcePage": "https://www.robolink.com/",
+    "assetUrl": "https://www.robolink.com/cdn/shop/t/41/assets/logo-r.svg?v=170178819498736989291772143975",
+    "width": 70,
+    "height": 54,
+    "categories": [
+      "Tech",
+      "Engineering"
+    ],
+    "tone": "symbol",
+    "variant": "Official R symbol used in current website header, not a favicon",
+    "bytes": 2985
+  },
+  {
+    "name": "Anduril",
+    "path": "images/companies/anduril.svg",
+    "logo": "anduril.svg",
+    "sourcePage": "https://www.anduril.com/",
+    "assetUrl": "https://www.anduril.com/assets/images/sprite.xxUz7Lb-gT.svg",
+    "width": 100,
+    "height": 19,
+    "categories": [
+      "Engineering",
+      "Tech"
+    ],
+    "tone": "wide",
+    "variant": "Exact official full wordmark and symbol extracted from navigation sprite; native currentColor rendered black",
+    "bytes": 4734
+  },
+  {
+    "name": "MaxCyte",
+    "logo": "maxcyte.svg",
+    "path": "images/companies/maxcyte.svg",
+    "sourcePage": "https://companieslogo.com/maxcyte/logo/",
+    "assetUrl": "https://companieslogo.com/img/orig/MXCT_BIG-1c88a473.svg?download=true&t=1780739374",
+    "width": 1554,
+    "height": 233,
+    "categories": [
+      "Healthcare",
+      "Research"
+    ],
+    "tone": "wide",
+    "variant": "Original full wordmark",
+    "bytes": 4527
+  },
+  {
+    "name": "Evercore",
+    "logo": "evercore.svg",
+    "path": "images/companies/evercore.svg",
+    "sourcePage": "https://www.evercore.com/_footer/",
+    "assetUrl": "https://www.evercore.com/wp-content/uploads/2024/08/logo-white.svg",
+    "width": 195.47,
+    "height": 30.74,
+    "categories": [
+      "Business"
+    ],
+    "tone": "reverse",
+    "variant": "Original full wordmark",
+    "bytes": 9671
+  },
+  {
+    "name": "Blizzard Entertainment",
+    "logo": "blizzard.svg",
+    "path": "images/companies/blizzard.svg",
+    "sourcePage": "https://www.blizzard.com/",
+    "assetUrl": "https://forge.akamaized.net/icons/blizzard-entertainment-logo.svg",
+    "width": 329,
+    "height": 171,
+    "categories": [
+      "Tech",
+      "Arts"
+    ],
+    "tone": "",
+    "variant": "Official current blue full Blizzard Entertainment lockup served by website navbar",
+    "bytes": 21019
+  },
+  {
+    "name": "Microsoft",
+    "logo": "microsoft.svg",
+    "path": "images/companies/microsoft.svg",
+    "width": 337.6,
+    "height": 72,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg?download=1",
+    "bytes": 3163
+  },
+  {
+    "name": "Meta",
+    "logo": "meta.svg",
+    "path": "images/companies/meta.svg",
+    "width": 948,
+    "height": 191,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg?download=1",
+    "bytes": 3383
+  },
+  {
+    "name": "Rippling",
+    "logo": "rippling.svg",
+    "path": "images/companies/rippling.svg",
+    "width": 127,
+    "height": 18,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://www.rippling.com/company/newsroom",
+    "assetUrl": "https://www.rippling.com/company/newsroom (exact inline SVG extraction)",
+    "bytes": 1998
+  },
+  {
+    "name": "Blue Matter",
+    "logo": "blue-matter.svg",
+    "path": "images/companies/blue-matter.svg",
+    "width": 225.4,
+    "height": 69.7,
+    "tone": "reverse",
+    "categories": [
+      "Business",
+      "Healthcare"
+    ],
+    "sourcePage": "https://bluematterconsulting.com/about-us/",
+    "assetUrl": "https://bluematterconsulting.com/about-us/ (exact inline SVG extraction)",
+    "bytes": 2997
+  },
+  {
+    "name": "Amazon Web Services (AWS)",
+    "logo": "aws.svg",
+    "path": "images/companies/aws.svg",
+    "width": 477.88,
+    "height": 295.8,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://aws.amazon.com/",
+    "assetUrl": "https://aws.amazon.com/ (exact inline SVG extraction)",
+    "bytes": 6418
+  },
+  {
+    "name": "Texas A&M University",
+    "logo": "texas-am.png",
+    "path": "images/companies/texas-am.png",
+    "width": 500,
+    "height": 112,
+    "tone": "wide",
+    "categories": [
+      "Research"
+    ],
+    "sourcePage": "https://www.tamu.edu/",
+    "assetUrl": "https://www.tamu.edu/_files/images/logos/primaryTAM.png",
+    "bytes": 12050
+  },
+  {
+    "name": "Populous",
+    "logo": "populous.svg",
+    "path": "images/companies/populous.svg",
+    "width": 1376,
+    "height": 154.98,
+    "tone": "wide",
+    "categories": [
+      "Engineering",
+      "Arts"
+    ],
+    "sourcePage": "https://populous.com/",
+    "assetUrl": "https://populous.com/ (exact inline SVG extraction)",
+    "bytes": 4185
+  },
+  {
+    "name": "OpenGov",
+    "logo": "opengov.svg",
+    "path": "images/companies/opengov.svg",
+    "width": 2959,
+    "height": 522,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://opengov.com/",
+    "assetUrl": "https://opengov.com/wp-content/uploads/2026/06/opengov-logo-frost.svg",
+    "bytes": 6907
+  },
+  {
+    "name": "LinkedIn",
+    "logo": "linkedin.svg",
+    "path": "images/companies/linkedin.svg",
+    "width": 103,
+    "height": 24,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://about.linkedin.com/",
+    "assetUrl": "https://about.linkedin.com/ (exact inline SVG extraction)",
+    "bytes": 2288
+  },
+  {
+    "name": "Citi",
+    "logo": "citi.svg",
+    "path": "images/companies/citi.svg",
+    "width": 204,
+    "height": 118,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://www.citigroup.com/global",
+    "assetUrl": "https://www.citigroup.com/global (embedded SVG extraction)",
+    "bytes": 1607
+  },
+  {
+    "name": "Gartner",
+    "logo": "gartner.svg",
+    "path": "images/companies/gartner.svg",
+    "width": 1080,
+    "height": 265,
+    "tone": "wide",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://www.gartner.com/en",
+    "assetUrl": "https://www.gartner.com/en (embedded SVG extraction)",
+    "bytes": 2667,
+    "variant": "Exact official embedded mark; empty vertical canvas trimmed, artwork unchanged"
+  },
+  {
+    "name": "Toyota",
+    "logo": "toyota.svg",
+    "path": "images/companies/toyota.svg",
+    "width": 838.45,
+    "height": 224,
+    "tone": "",
+    "categories": [
+      "Engineering"
+    ],
+    "sourcePage": "https://www.toyota.com/",
+    "assetUrl": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:caee6520-2e75-4408-b632-247c747a3e53/as/VIS_toyota_logo_horiz_black_RGB_2023.svg",
+    "bytes": 2177
+  },
+  {
+    "name": "Liberty Mutual",
+    "logo": "liberty-mutual.svg",
+    "path": "images/companies/liberty-mutual.svg",
+    "width": 360,
+    "height": 92,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://www.libertymutual.com/",
+    "assetUrl": "https://www.libertymutual.com/ (exact inline SVG extraction)",
+    "bytes": 8457
+  },
+  {
+    "name": "NYU Langone Health",
+    "logo": "nyu-langone.svg",
+    "path": "images/companies/nyu-langone.svg",
+    "width": 129,
+    "height": 55,
+    "tone": "reverse",
+    "categories": [
+      "Healthcare",
+      "Research"
+    ],
+    "sourcePage": "https://nyulangone.org/",
+    "assetUrl": "https://nyulangone.org/ (embedded SVG extraction)",
+    "bytes": 7852
+  },
+  {
+    "name": "Transitions LifeCare",
+    "logo": "transitions-lifecare.png",
+    "path": "images/companies/transitions-lifecare.png",
+    "width": 600,
+    "height": 244,
+    "tone": "",
+    "categories": [
+      "Healthcare"
+    ],
+    "sourcePage": "https://transitionslifecare.org/",
+    "assetUrl": "https://transitionslifecare.org/wp-content/uploads/2026/04/tlc-header-logo_logomark_600x244.png",
+    "bytes": 56226
+  },
+  {
+    "name": "Angi",
+    "logo": "angi.svg",
+    "path": "images/companies/angi.svg",
+    "width": 79,
+    "height": 48,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://www.angi.com/company",
+    "assetUrl": "https://media.angi.com/s3fs-public/Angi-logo-Orange.svg",
+    "bytes": 2833
+  },
+  {
+    "name": "Sunrun",
+    "logo": "sunrun.svg",
+    "path": "images/companies/sunrun.svg",
+    "width": 3573,
+    "height": 676,
+    "tone": "wide",
+    "categories": [
+      "Engineering"
+    ],
+    "sourcePage": "https://www.sunrun.com/",
+    "assetUrl": "https://www.sunrun.com/ (exact inline SVG extraction)",
+    "bytes": 2633
+  },
+  {
+    "name": "Salesforce",
+    "logo": "salesforce.svg",
+    "path": "images/companies/salesforce.svg",
+    "width": 205.73,
+    "height": 144,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://www.salesforce.com/",
+    "assetUrl": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/11/logo-salesforce.svg?w=1024",
+    "bytes": 6663
+  },
+  {
+    "name": "Pennsylvania Game Commission",
+    "logo": "pa-game.png",
+    "path": "images/companies/pa-game.png",
+    "width": 1000,
+    "height": 163,
+    "tone": "wide",
+    "categories": [
+      "Public Service"
+    ],
+    "sourcePage": "https://www.pa.gov/agencies/pgc",
+    "assetUrl": "https://www.pa.gov/content/experience-fragments/copapwp-pagov/en/pgc/social_media_with_logo/social-main-page/_jcr_content/root/columncontrol/columControl1/image.coreimg.png/1733321421053/pennsylvania-logo-blue--1-.png",
+    "bytes": 55331
+  },
+  {
+    "name": "MIT Lincoln Laboratory",
+    "logo": "mit-lincoln.png",
+    "path": "images/companies/mit-lincoln.png",
+    "width": 1000,
+    "height": 98,
+    "tone": "wide",
+    "categories": [
+      "Research",
+      "Engineering"
+    ],
+    "sourcePage": "https://www.ll.mit.edu/about/history/lincoln-laboratory-logo",
+    "assetUrl": "https://www.ll.mit.edu/sites/default/files/styles/no_crop_large/public/other/image/2018-04/New_Full_Logo-BLACK-2500w.png?itok=w9lsySTK",
+    "bytes": 29872
+  },
+  {
+    "name": "Sprout Social",
+    "logo": "sprout-social.png",
+    "path": "images/companies/sprout-social.png",
+    "width": 368,
+    "height": 74,
+    "tone": "wide",
+    "categories": [
+      "Tech"
+    ],
+    "sourcePage": "https://sproutsocial.com/",
+    "assetUrl": "https://brandfolder.sproutsocial.com/VXTUTVL1/at/8vwz9b7w83rhgfc8xvm8t8/lgo_sprout_lockup.png?auto=webp&format=png&width=368",
+    "bytes": 12620
+  },
+  {
+    "name": "Critical Path Advisors",
+    "logo": "critical-path-advisors.png",
+    "path": "images/companies/critical-path-advisors.png",
+    "width": 600,
+    "height": 188,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://criticalpathadvisors.com/",
+    "assetUrl": "https://criticalpathadvisors.com/wp-content/uploads/2026/03/CriticalPath-Logo-No-Tagline.png",
+    "bytes": 30456
+  },
+  {
+    "name": "Deloitte",
+    "logo": "deloitte.svg",
+    "path": "images/companies/deloitte.svg",
+    "width": 182,
+    "height": 34,
+    "tone": "reverse",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://www.deloitte.com/us/en.html",
+    "assetUrl": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg",
+    "bytes": 2783
+  },
+  {
+    "name": "Rivian",
+    "logo": "rivian.svg",
+    "path": "images/companies/rivian.svg",
+    "width": 200,
+    "height": 40,
+    "tone": "wide",
+    "categories": [
+      "Engineering"
+    ],
+    "sourcePage": "https://rivian.com/",
+    "assetUrl": "https://images.rivian.com/2md5qhoeajym/57NSS2kAXCVoGLLPAgbLcG/898d1b6e94f24ce50ea243d56913fb6c/header_logo.svg",
+    "bytes": 4246
+  },
+  {
+    "name": "US Navy",
+    "logo": "us-navy.svg",
+    "path": "images/companies/us-navy.svg",
+    "width": 115,
+    "height": 48,
+    "tone": "reverse",
+    "categories": [
+      "Public Service"
+    ],
+    "sourcePage": "https://www.navy.com/",
+    "assetUrl": "https://www.navy.com/themes/custom/navycom/logo.svg",
+    "bytes": 33972
+  },
+  {
+    "name": "PNC Bank",
+    "logo": "pnc.png",
+    "path": "images/companies/pnc.png",
+    "width": 600,
+    "height": 180,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "sourcePage": "https://investor.pnc.com/",
+    "assetUrl": "https://d1io3yog0oux5.cloudfront.net/_da0a7676a2198f250c11be3ad159fa1b/pnc/logo.png",
+    "bytes": 5770
+  },
+  {
+    "name": "US Air Force",
+    "logo": "us-air-force.png",
+    "path": "images/companies/us-air-force.png",
+    "width": 103,
+    "height": 80,
+    "tone": "reverse",
+    "categories": [
+      "Public Service"
+    ],
+    "sourcePage": "https://www.airforce.com/",
+    "assetUrl": "https://www.airforce.com/content/dam/airforce/en/images/total-force-2023/tf-icons/AF%20logo.png",
+    "bytes": 1797
+  },
+  {
+    "name": "Philadelphia District Attorney’s Office",
+    "logo": "philadelphia-da.png",
+    "path": "images/companies/philadelphia-da.png",
+    "width": 700,
+    "height": 500,
+    "tone": "",
+    "categories": [
+      "Public Service"
+    ],
+    "sourcePage": "https://phillyda.org/",
+    "assetUrl": "https://phillyda.org/wp-content/themes/dao/assets/images/dao-logo-clean.png",
+    "bytes": 23137
+  },
+  {
+    "name": "CVP (Customer Value Partners)",
+    "logo": "cvp.png",
+    "path": "images/companies/cvp.png",
+    "width": 256,
+    "height": 256,
+    "tone": "symbol",
+    "categories": [
+      "Business",
+      "Tech",
+      "Healthcare"
+    ],
+    "sourcePage": "https://careers.ncivirtualcareers.com/companies/customer-value-partners",
+    "assetUrl": "https://assets.cavuno.com/company_logo/jh76ycpc8f5k878tnt1hbv6sy18h8a6r/3a86fcfb-5ca2-4e2c-8f3d-e97a799ab95f.webp",
+    "bytes": 15843,
+    "variant": "Current CVP symbol from NCI careers board; official company website blocks automated retrieval"
+  },
+  {
+    "name": "ECS Group of Companies",
+    "logo": "ecs.png",
+    "path": "images/companies/ecs.png",
+    "sourcePage": "https://www.ecslimited.com/",
+    "assetUrl": "https://www.ecslimited.com/wp-content/uploads/2022/08/ecs-logo.png",
+    "width": 288,
+    "height": 288,
+    "tone": "symbol",
+    "categories": [
+      "Engineering"
+    ],
+    "bytes": 25263
+  },
+  {
+    "name": "Tucker Arensberg",
+    "logo": "tucker-arensberg.png",
+    "path": "images/companies/tucker-arensberg.png",
+    "sourcePage": "https://tuckerlaw.com/",
+    "assetUrl": "https://tuckerlaw.com/wp-content/themes/tucker-law/assets/images/barnd-logo-black.png",
+    "width": 224,
+    "height": 40,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "bytes": 6626
+  },
+  {
+    "name": "Connecticut Green Bank",
+    "logo": "connecticut-green-bank.png",
+    "path": "images/companies/connecticut-green-bank.png",
+    "sourcePage": "https://www.ctgreenbank.com/",
+    "assetUrl": "https://www.ctgreenbank.com/wp-content/uploads/2026/06/ctgb-logo-horizontal-768x158.jpg",
+    "width": 768,
+    "height": 158,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "bytes": 105742
+  },
+  {
+    "name": "Loudoun Community Cat Coalition",
+    "logo": "loudoun-community-cat-coalition.png",
+    "path": "images/companies/loudoun-community-cat-coalition.png",
+    "sourcePage": "https://www.loudouncommunitycats.org/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/57db2203b8a79b34cba38070/1474917217672-7KUQDOJ1SAQQB5XV758L/lccc-logo-white.png?format=750w",
+    "width": 750,
+    "height": 379,
+    "tone": "reverse",
+    "categories": [
+      "Public Service"
+    ],
+    "bytes": 66733
+  },
+  {
+    "name": "Meltzer, Lippe, Goldstein & Breitstone",
+    "logo": "meltzer-lippe.png",
+    "path": "images/companies/meltzer-lippe.png",
+    "sourcePage": "https://meltzerlippe.com/",
+    "assetUrl": "https://meltzerlippe.com/wp-content/uploads/Meltzer-LippeV5-768x256.png",
+    "width": 768,
+    "height": 256,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "bytes": 7477
+  },
+  {
+    "name": "Andrei Lgnd",
+    "logo": "andrei-lgnd.png",
+    "path": "images/companies/andrei-lgnd.png",
+    "sourcePage": "https://andreilgnd.com/",
+    "assetUrl": "https://andreilgnd.com/cdn/shop/files/ANDREI-LGND-DROP-SHADOW-LOGO-3000X3000_8afefe7f-bba4-45ed-8928-a2e718cdba1e_540x540.png?v=1641030913",
+    "width": 532,
+    "height": 256,
+    "tone": "",
+    "categories": [
+      "Arts"
+    ],
+    "bytes": 61171,
+    "variant": "Official transparent artwork; unused transparent outer padding trimmed without modifying the mark"
+  },
+  {
+    "name": "Envestnet",
+    "logo": "envestnet.svg",
+    "path": "images/companies/envestnet.svg",
+    "sourcePage": "https://www.envestnet.com/",
+    "assetUrl": "https://www.envestnet.com/sites/default/files/envestnet_logo.584dcbdba8d4e3b81ca52c9cafe5f7d7.svg",
+    "width": 90,
+    "height": 28,
+    "tone": "",
+    "categories": [
+      "Business",
+      "Tech"
+    ],
+    "bytes": 3500
+  },
+  {
+    "name": "UiPath",
+    "logo": "uipath.svg",
+    "path": "images/companies/uipath.svg",
+    "sourcePage": "https://www.uipath.com/",
+    "assetUrl": "https://www.uipath.com/",
+    "width": 132,
+    "height": 43,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "bytes": 4666,
+    "variant": "Exact inline SVG extracted from official website"
+  },
+  {
+    "name": "Federated Hermes (formerly Federated Investors)",
+    "logo": "federated-hermes.svg",
+    "path": "images/companies/federated-hermes.svg",
+    "sourcePage": "https://www.federatedhermes.com/investor-relations/corporate-overview",
+    "assetUrl": "https://www.federatedhermes.com/cms-image-proxy/assets/fh-header-logo.svg/Zz02NjBmODY4MjUzZjYxMWVmOGE1MWUyNzgyODUwNDI1OQ==?host=https%3A%2F%2Fimages2.cmp.optimizely.com&sig=gXDDb7437RaW4yfW8ejQHWUiRoBKR753fd1J4dSWbXY%3D",
+    "width": 172,
+    "height": 42,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "bytes": 10868
+  },
+  {
+    "name": "impact.com",
+    "logo": "impact.svg",
+    "path": "images/companies/impact.svg",
+    "sourcePage": "https://impact.com/",
+    "assetUrl": "https://impact.com/",
+    "width": 1378,
+    "height": 200,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "bytes": 4224,
+    "variant": "Exact inline SVG extracted from official website"
+  },
+  {
+    "name": "Teleflex",
+    "logo": "teleflex.svg",
+    "path": "images/companies/teleflex.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Teleflex_logo.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Teleflex_logo.svg",
+    "width": 1536,
+    "height": 232,
+    "tone": "",
+    "categories": [
+      "Healthcare"
+    ],
+    "bytes": 1791
+  },
+  {
+    "name": "SiriusXM",
+    "logo": "siriusxm.svg",
+    "path": "images/companies/siriusxm.svg",
+    "sourcePage": "https://www.siriusxm.com/",
+    "assetUrl": "https://www.siriusxm.com/",
+    "width": 138,
+    "height": 24,
+    "tone": "",
+    "categories": [
+      "Tech",
+      "Arts"
+    ],
+    "bytes": 2659,
+    "variant": "Exact inline SVG extracted from official website"
+  },
+  {
+    "name": "Lockheed Martin",
+    "logo": "lockheed-martin.svg",
+    "path": "images/companies/lockheed-martin.svg",
+    "sourcePage": "https://www.lockheedmartin.com/",
+    "assetUrl": "https://www.lockheedmartin.com/content/dam/lockheed-martin/general/lm-logo.svg",
+    "width": 2132,
+    "height": 322,
+    "tone": "",
+    "categories": [
+      "Engineering"
+    ],
+    "bytes": 3709
+  },
+  {
+    "name": "Aurora",
+    "logo": "aurora.svg",
+    "path": "images/companies/aurora.svg",
+    "sourcePage": "https://aurora.tech/",
+    "assetUrl": "https://aurora.tech/",
+    "width": 360,
+    "height": 99,
+    "tone": "",
+    "categories": [
+      "Engineering",
+      "Tech"
+    ],
+    "bytes": 1341,
+    "variant": "Exact inline SVG extracted from official website"
+  },
+  {
+    "name": "Apple",
+    "logo": "apple.svg",
+    "path": "images/companies/apple.svg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg",
+    "width": 814,
+    "height": 1000,
+    "tone": "symbol",
+    "categories": [
+      "Tech"
+    ],
+    "bytes": 660
+  },
+  {
+    "name": "ITRS",
+    "logo": "itrs.svg",
+    "path": "images/companies/itrs.svg",
+    "sourcePage": "https://www.itrsgroup.com/",
+    "assetUrl": "https://cdn.itrsgroup.com/images/cdn_sprite.svg",
+    "width": 110,
+    "height": 40,
+    "tone": "",
+    "categories": [
+      "Tech"
+    ],
+    "bytes": 2482,
+    "variant": "Exact inline SVG extracted from official website"
+  },
+  {
+    "name": "Caidya",
+    "logo": "caidya.svg",
+    "path": "images/companies/caidya.svg",
+    "sourcePage": "https://www.caidya.com/",
+    "assetUrl": "https://www.caidya.com/wp-content/themes/caidya26/img/caidya-logo-pink.svg",
+    "width": 167,
+    "height": 45,
+    "tone": "",
+    "categories": [
+      "Healthcare",
+      "Research"
+    ],
+    "bytes": 2809
+  },
+  {
+    "name": "GM Financial",
+    "logo": "gm-financial.png",
+    "path": "images/companies/gm-financial.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:GM_Financial_Logo.svg",
+    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/GM_Financial_Logo.svg/960px-GM_Financial_Logo.svg.png",
+    "width": 900,
+    "height": 238,
+    "tone": "",
+    "categories": [
+      "Business"
+    ],
+    "bytes": 18702,
+    "license": "CC BY-SA 4.0",
+    "author": "GM Financial",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "variant": "Unmodified Wikimedia raster rendering of official GM Financial logotype, downscaled to 900px"
+  }
+]

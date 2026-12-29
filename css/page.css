@@ -1,0 +1,557 @@
+/* ==========================================================================
+   Inner pages. Loads base.css for the shared chrome, then adds the handful of
+   section patterns every content page is built from.
+   ========================================================================== */
+/* ---------- intro ----------
+   The site header is positioned over the page and runs white, so every inner
+   page needs something dark beneath it. This is that, and it carries the
+   page title. The home page uses its hero for the same job. */
+.intro {
+    padding: clamp(132px, 16vw, 230px) var(--gutter) clamp(52px, 7vw, 96px);
+    background: var(--black);
+    color: var(--white);
+}
+
+.kicker {
+    margin-bottom: clamp(14px, 1.8vw, 22px);
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.intro h1 {
+    font-size: clamp(40px, 7.4vw, 120px);
+    font-weight: 900;
+    letter-spacing: -.035em;
+}
+
+.standfirst {
+    margin-top: clamp(18px, 2.3vw, 30px);
+    max-width: 65ch;
+    font-size: clamp(18px, 1.7vw, 24px);
+    line-height: 1.35;
+}
+
+/* ---------- sub-nav ----------
+   Only on the two hubs. Sits on the black intro so it reads as part of it. */
+.subnav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 clamp(18px, 2.4vw, 36px);
+    padding: 0 var(--gutter) clamp(30px, 4vw, 52px);
+    background: var(--black);
+}
+
+.subnav a {
+    padding: 12px 0;
+    color: var(--dim);
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.subnav a:hover {
+    color: var(--white);
+}
+
+.subnav a[aria-current="page"] {
+    color: var(--gold);
+    box-shadow: inset 0 -3px 0 var(--gold);
+}
+
+/* ---------- motto band ----------
+   Love, Honor and Truth, given a full-width line of their own. */
+.motto {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0 clamp(20px, 4vw, 70px);
+    padding: clamp(34px, 4.4vw, 68px) var(--gutter);
+    background: var(--gold);
+    color: var(--black);
+    text-align: center;
+}
+
+.motto b {
+    font: 900 clamp(28px, 4.6vw, 70px)/1 var(--display);
+    letter-spacing: -.03em;
+}
+
+.motto i {
+    color: rgb(0 0 0 / .45);
+    font-size: clamp(18px, 2.4vw, 34px);
+    font-style: normal;
+}
+
+/* ---------- prose ---------- */
+.prose {
+    display: grid;
+    gap: clamp(28px, 3.4vw, 48px);
+    padding: var(--section-y) var(--gutter);
+    background: var(--white);
+}
+
+.prose h2 {
+    font-size: clamp(30px, 3.6vw, 56px);
+}
+
+.prose p {
+    font-size: clamp(18px, 1.35vw, 21px);
+}
+
+.prose .lead {
+    max-width: 34ch;
+    font-size: clamp(22px, 2.3vw, 34px);
+    font-family: var(--display);
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -.02em;
+}
+
+/* ---------- card row ----------
+   Traditions, and anywhere else a few things sit side by side. */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: clamp(28px, 3.4vw, 54px);
+    padding: var(--section-y) var(--gutter);
+    background: var(--white);
+}
+
+.cards > * {
+    display: grid;
+    gap: 14px;
+    align-content: start;
+}
+
+.cards .holder {
+    aspect-ratio: 4 / 3;
+}
+
+.cards h3 {
+    font-size: clamp(26px, 2.6vw, 40px);
+    font-weight: 900;
+}
+
+.cards p {
+    max-width: 38ch;
+}
+
+.cards a {
+    font-weight: 700;
+    text-underline-offset: .25em;
+}
+
+/* ---------- name list ----------
+   Officers. Works as names alone (Buggy) or with a .portrait holder first in
+   each li (Leadership). */
+.roster {
+    padding: var(--section-y) var(--gutter);
+    background: var(--white);
+}
+
+.roster ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+    gap: 0 clamp(36px, 5vw, 90px);
+    margin-top: clamp(30px, 4vw, 56px);
+}
+
+.roster li {
+    display: grid;
+    gap: 2px;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+}
+
+.roster b {
+    font: 800 clamp(24px, 2vw, 35px)/1.1 var(--display);
+    letter-spacing: -.02em;
+}
+
+.roster span {
+    color: #666;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+/* ---------- closing call to action ---------- */
+.cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px 60px;
+    padding: clamp(68px, 9vw, 150px) var(--gutter) clamp(44px, 5vw, 76px);
+    background: var(--black);
+    color: var(--white);
+}
+
+.cta h2 {
+    flex: 1 1 55%;
+    font-size: clamp(36px, 7vw, 110px);
+    font-weight: 900;
+    line-height: 1.03;
+    letter-spacing: -.04em;
+}
+
+.cta p {
+    max-width: 28ch;
+    margin-bottom: 20px;
+    font-size: clamp(18px, 1.5vw, 22px);
+}
+
+/* ---------- placeholder ----------
+   Should look unfinished, so an empty page is never mistaken for a done one. */
+.todo {
+    display: grid;
+    gap: 12px;
+    padding: var(--section-y) var(--gutter);
+    background: var(--stone);
+    border-top: 8px solid var(--gold);
+}
+
+.todo b {
+    font: 800 clamp(20px, 2vw, 28px)/1.1 var(--display);
+}
+
+.todo p {
+    max-width: 54ch;
+}
+
+@media (max-width: 760px) {
+    .motto {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .motto i {
+        display: none;
+    }
+}
+
+/* ---------- photographs (base rule is in base.css) ---------- */
+.cards .shot {
+    aspect-ratio: 4 / 3;
+}
+
+.figure {
+    display: grid;
+    gap: 14px;
+    padding: var(--section-y) var(--gutter) 0;
+    background: var(--white);
+}
+
+/* Lead photographs show the whole frame. Capping the height while .shot
+   inherits object-fit: cover silently crops the subject out — it sliced the
+   buggy in half — so these size purely from their own aspect ratio. */
+.figure .shot {
+    max-height: none;
+    object-fit: contain;
+}
+
+.caption {
+    max-width: 62ch;
+    color: #555;
+    font-size: 16px;
+}
+
+/* ---------- roster ----------
+   em carries what the officer actually does, from the chapter's own wording. */
+.roster em {
+    margin-top: 6px;
+    max-width: 46ch;
+    color: #444;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 1.45;
+}
+
+.roster.alt {
+    padding-top: 0;
+}
+
+.roster.alt ol {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.roster.alt b {
+    font-size: clamp(20px, 1.7vw, 26px);
+}
+
+/* Portraits: above the name on wide screens, beside it on phones. */
+.roster li:has(.portrait) {
+    align-content: start;
+    padding-bottom: clamp(28px, 3vw, 44px);
+}
+
+.roster .portrait {
+    aspect-ratio: 1;
+    margin-bottom: 16px;
+}
+
+.roster .portrait span {
+    color: inherit;
+    font-size: 14px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+@media (max-width: 760px) {
+    .roster ol:has(.portrait) {
+        grid-template-columns: 1fr;
+    }
+
+    .roster li:has(.portrait) {
+        grid-template-columns: 104px 1fr;
+        column-gap: 18px;
+        padding-bottom: 20px;
+    }
+
+    .roster li:has(.portrait) > * {
+        grid-column: 2;
+    }
+
+    .roster li > .portrait {
+        grid-column: 1;
+        grid-row: 1 / span 4;
+        align-self: start;
+        margin-bottom: 0;
+    }
+}
+
+/* ---------- rush schedule ---------- */
+.schedule {
+    padding: var(--section-y) var(--gutter);
+    background: var(--white);
+}
+
+.schedule > p {
+    margin-top: 16px;
+}
+
+.schedule-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: clamp(30px, 4vw, 70px);
+    margin-top: clamp(28px, 3.4vw, 48px);
+}
+
+.schedule h3 {
+    margin-bottom: 10px;
+    color: #5c4a1c;
+    font-family: var(--body);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.schedule-cols > div {
+    border-top: 3px solid var(--black);
+    padding-top: 18px;
+}
+
+.schedule li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 20px;
+    padding: 14px 0;
+    border-top: 1px solid rgb(0 0 0 / .18);
+}
+
+.schedule li b {
+    font: 700 clamp(19px, 1.7vw, 24px)/1.2 var(--display);
+}
+
+.schedule li span {
+    color: #5c4a1c;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+/* ---------- the composite archive ----------
+   Thirty-nine of these survive, one per year, each a whole chapter
+   photographed together. Shown as plates on black so they read as archive
+   material rather than as page furniture. */
+.archive {
+    padding: 0 var(--gutter) var(--section-y);
+    background: var(--white);
+}
+
+.archive ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: clamp(18px, 2.2vw, 32px);
+}
+
+.archive li {
+    display: grid;
+    gap: 10px;
+}
+
+.archive img {
+    width: 100%;
+    height: auto;
+    background: var(--black);
+}
+
+.archive b {
+    font: 800 clamp(17px, 1.3vw, 21px)/1 var(--display);
+    font-variant-numeric: tabular-nums;
+}
+
+.archive .caption {
+    margin-top: clamp(18px, 2vw, 28px);
+}
+
+/* Personal stories carry the same photographic rhythm as the home page. */
+.personal-story {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: clamp(28px, 6vw, 90px);
+    align-items: center;
+    padding: var(--section-y) var(--gutter);
+    background: var(--gold);
+}
+.personal-story > div { display: grid; gap: 24px; }
+.personal-story h2 { max-width: 14ch; font-size: clamp(34px, 4.6vw, 68px); font-weight: 750; line-height: 1.1; }
+.personal-story p { max-width: 44ch; }
+.personal-story .shot { width: 100%; height: auto; }
+.personal-story .text-link { justify-self: start; }
+
+/* Actual brand marks keep their own proportions and accessible names. */
+.companies { padding: var(--section-y) var(--gutter); background: var(--white); }
+.companies-intro { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px 6vw; align-items: end; }
+.companies h2 { max-width: 16ch; font-size: clamp(34px, 4.6vw, 68px); font-weight: 750; line-height: 1.1; }
+.companies-intro p { max-width: 40ch; }
+.company-names { display: flex; flex-wrap: wrap; justify-content: center; gap: 44px 32px; margin-top: clamp(36px,4vw,60px); }
+.company-names li { flex: 0 1 calc(25% - 24px); min-width: 0; display: grid; justify-items: center; align-content: start; text-align: center; }
+.company-names li[hidden] { display: none; }
+.company-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 82px; }
+.company-logo img { width: auto; max-width: min(100%,180px); height: auto; max-height: 52px; object-fit: contain; }
+.company-logo--wide img { max-width: 210px; width: 100%; }
+.company-logo--tall img { height: 78px; max-height: 78px; }
+.company-logo--symbol img { height: 68px; max-height: 68px; }
+.company-logo--reverse { max-width: 210px; background: var(--black); padding: 16px; }
+.company-filter-bar { display: grid; grid-template-columns: minmax(0,1fr) minmax(220px,280px); gap: 20px 32px; align-items: end; margin-top: 36px; }
+.company-filter-bar[hidden] { display: none; }
+.company-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.company-filters button { min-height: 44px; padding: 8px 18px; border: 1px solid #c9c9c1; background: var(--white); color: var(--black); font: 600 15px/1.4 var(--body); cursor: pointer; }
+.company-filters button:hover { background: var(--stone); border-color: var(--black); }
+.company-filters button[aria-pressed="true"] { background: var(--black); color: var(--white); border-color: var(--black); }
+.company-filters button:focus-visible { outline: 3px solid var(--gold-text); outline-offset: 3px; }
+.company-search, .company-category-mobile { display: grid; gap: 8px; font-size: 14px; font-weight: 600; }
+.company-category-mobile { display: none; }
+.company-search input, .company-category-mobile select { width: 100%; min-width: 0; min-height: 46px; padding: 10px 12px; border: 1px solid #aaa; border-radius: 0; background: var(--white); color: var(--black); font: 400 16px/1.4 var(--body); }
+.company-search input:focus-visible, .company-category-mobile select:focus-visible { outline: 3px solid var(--gold-text); outline-offset: 3px; }
+.company-filter-count { grid-column: 1 / -1; font-size: 14px; color: #555; }
+.company-empty { margin-top: 32px; }
+.company-empty[hidden], .company-more[hidden] { display: none; }
+.company-more { margin-top: 40px; text-align: center; }
+.company-more .button { max-width: 100%; border: 0; padding: 12px 22px; font: 650 16px/1.4 var(--body); white-space: normal; cursor: pointer; }
+.company-more .button[aria-disabled="true"] { opacity: .65; cursor: default; }
+.company-more .button[aria-disabled="true"]:hover { background: var(--gold); transform: none; }
+.page-career .intro { padding-top: 142px; padding-bottom: 48px; }
+.page-career .intro h1 { font-size: clamp(52px,6.5vw,94px); }
+.page-career .companies { padding-top: 60px; }
+.page-career .companies h2 { font-size: clamp(32px,3.6vw,52px); }
+.intro { position: relative; }
+.intro-prop { position: absolute; right: var(--gutter); top: 156px; width: 190px; }
+.page-rush .intro h1, .page-brotherhood .intro h1 { max-width: 72%; }
+.roster li { align-content: start; }
+@media (max-width: 1080px) {
+    .intro-prop { display: none; }
+    .page-rush .intro h1, .page-brotherhood .intro h1 { max-width: none; }
+}
+.company-note { margin-top: 38px; font-size: 16px; color: #555; }
+
+/* Each update is a complete, linkable story, with its own date and source. */
+.news-story { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: center; padding: var(--section-y) var(--gutter); background: var(--white); scroll-margin-top: 100px; }
+.news-story:nth-of-type(even) { background: var(--stone); }
+.news-story:nth-of-type(even) > .shot { order: -1; }
+.news-story > div { display: grid; gap: 22px; min-width: 0; }
+.news-story h2 { max-width: 19ch; font-size: clamp(32px, 4.2vw, 62px); font-weight: 750; line-height: 1.12; }
+.news-story p { max-width: 48ch; }
+.news-story time { font-size: 15px; color: #555; }
+.news-story .shot { width: 100%; height: auto; }
+.news-story .text-link { color: var(--gold-text, #715617); }
+.news-source { color: #555; font-size: 14px; }
+.news-source a { text-underline-offset: .22em; }
+
+.questions { max-width: 880px; }
+.questions details { padding: 24px 0; border-bottom: 1px solid #d5d5d0; }
+.questions summary { cursor: pointer; font: 700 clamp(21px, 2vw, 28px)/1.35 var(--display); }
+.questions details p { margin-top: 20px; max-width: 58ch; }
+.questions a { text-underline-offset: .22em; }
+
+/* Secondary headings have room to breathe without competing with the hero. */
+.cards h3 { font-weight: 750; line-height: 1.14; }
+.intro .standfirst { max-width: 48ch; }
+.prose > p a { overflow-wrap: anywhere; }
+
+@media (max-width: 1024px) {
+    .company-filter-bar { grid-template-columns: minmax(0,1fr); }
+    .company-search { max-width: 360px; }
+    .company-names { gap: 36px 24px; }
+    .company-names li { flex-basis: calc(33.333% - 16px); }
+}
+@media (max-width: 760px) {
+    .personal-story, .companies-intro, .news-story { grid-template-columns: minmax(0, 1fr); }
+    .personal-story > div { order: -1; }
+    .news-story:nth-of-type(even) > .shot { order: 0; }
+    .company-names { gap: 30px 24px; }
+    .company-names li { flex-basis: calc(50% - 12px); }
+    .company-logo { height: 74px; }
+    .company-logo img { max-width: 100%; max-height: 46px; }
+    .company-logo--tall img { height: 70px; max-height: 70px; }
+    .company-logo--symbol img { height: 60px; max-height: 60px; }
+    .company-filters button { padding: 8px 14px; }
+    .company-filters { display: none; }
+    .company-category-mobile { display: grid; }
+    .company-filter-bar { grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 16px 12px; align-items: end; margin-top: 28px; }
+    .company-search { max-width: none; }
+    .page-career .intro { padding-top: 118px; padding-bottom: 32px; }
+    .page-career .intro .standfirst { font-size: 18px; }
+    .page-career .companies { padding-top: 44px; }
+    .page-career .companies-intro { gap: 18px; }
+    .page-career .company-names { margin-top: 28px; }
+    .news-story h2 { max-width: 20ch; }
+    .roster li:has(.portrait) { grid-template-columns: minmax(72px, 104px) minmax(0, 1fr); }
+    .roster b { overflow-wrap: anywhere; }
+}
+@media (max-width: 360px) {
+    .company-filter-bar { grid-template-columns: minmax(0,1fr); }
+}
+/* Show photographs and awards completely; a uniform crop can remove faces,
+   buggy wheels or the words on a certificate. */
+.cards .shot { aspect-ratio: auto; height: clamp(190px,22vw,300px); object-fit: contain; object-position: center; }
+/* Crop the untouched award photograph to the printed certificate. The source
+   rectangle (300,550,930,665) excludes the hand without rebuilding any text. */
+.award-certificate { position: relative; width: 100%; aspect-ratio: 930 / 665; overflow: hidden; background: #fff; }
+.award-certificate img { position: absolute; width: 138.27957%; max-width: none; height: auto; left: -32.25806%; top: -82.70677%; }
+.figure .shot { max-width: min(100%,var(--native-width,1160px),1160px); max-height: 78svh; justify-self: center; object-fit: contain; }
+.figure:has(.caption) { padding-top: clamp(40px,5vw,76px); }
+.figure .caption { max-width: 1160px; width: 100%; justify-self: center; }
+.prose + .figure, .figure + .prose, .cards + .prose, .prose + .cards { padding-top: clamp(44px,5vw,76px); }
+.personal-story .shot { max-height: 580px; object-fit: contain; }
+.chapter-timeline { padding: clamp(44px,5vw,76px) var(--gutter); background: var(--stone); }
+.chapter-timeline ol { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 36px; }
+.chapter-timeline li { display: grid; gap: 20px; align-content: start; }
+.chapter-timeline h2 { font-size: clamp(40px,5vw,68px); }
+.chapter-timeline p { max-width: 34ch; }
+@media (max-width: 760px) {
+    .cards .shot { height: auto; max-height: 440px; }
+    .figure .shot { max-height: none; }
+    .intro { padding-bottom: 48px; }
+    .chapter-timeline ol { grid-template-columns: 1fr; }
+}

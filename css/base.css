@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Shared by every page: fonts, tokens, reset, header, footer, and the few
+   primitives used site-wide. Page-specific rules live in home.css or page.css.
+   ========================================================================== */
+
+@font-face { font-family: "Besley"; src: url("../fonts/besley.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("../fonts/libre-franklin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+    --black: #111310;
+    --white: #fff;
+    --gold: #c8a046;
+    --umber: #6d5420;
+    --stone: #e7e4dc;
+    --gold-text: #715617;
+    --night: #26221a;
+    --rule: #555;
+    --dim: #c9c9c9;
+    --gutter: clamp(20px, 4vw, 64px);
+    --section-y: clamp(76px, 9vw, 140px);
+    --display: "Besley", "Rockwell", Georgia, serif;
+    --body: "Libre Franklin", "Franklin Gothic Medium", Arial, sans-serif;
+    --ease: cubic-bezier(.76, 0, .18, 1);
+    /* Legacy progress skin, now switched discretely by the hero controller. */
+    --p: 1;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--black); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--black); font: 400 18px/1.55 var(--body); }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3 { font-family: var(--display); font-weight: 750; letter-spacing: -.035em; line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(34px, 4.5vw, 68px); }
+p { max-width: 60ch; text-wrap: pretty; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; background: var(--gold); color: var(--black); font-weight: 650; text-decoration: none; white-space: nowrap; transition: background .18s ease, transform .18s ease; }
+.button:hover { background: #dfba64; transform: translateY(-2px); }
+.button:active { transform: translateY(0); }
+.text-link { font-weight: 700; text-underline-offset: .25em; text-decoration-thickness: 2px; }
+.text-link:hover { text-decoration-thickness: 4px; }
+
+/* ---------- photo holders: put an <img> inside to replace one ---------- */
+.holder {
+    --line: rgb(0 0 0 / .28);
+    position: relative; display: grid; place-items: center; overflow: hidden;
+    background:
+        linear-gradient(to top right, transparent calc(50% - .6px), var(--line) 0 calc(50% + .6px), transparent 0),
+        linear-gradient(to bottom right, transparent calc(50% - .6px), var(--line) 0 calc(50% + .6px), transparent 0),
+        var(--tone);
+}
+.holder span { padding: .35em .8em; background: var(--tone); font-size: 14px; font-weight: 600; line-height: 1.3; text-align: center; }
+.holder img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.stone { --tone: var(--stone); color: var(--black); }
+.gold { --tone: var(--gold); color: var(--black); }
+.umber { --tone: var(--umber); --line: rgb(255 255 255 / .28); color: var(--white); }
+/* Loading screen eras: sepia prints, then black and white, then colour */
+.sepia { --tone: #96793f; color: var(--black); }
+.ash { --tone: #92908a; color: var(--black); }
+.straw { --tone: #e6cb86; color: var(--black); }
+.night { --tone: var(--night); --line: rgb(255 255 255 / .13); color: #b9b2a2; }
+.black { --tone: var(--black); --line: rgb(255 255 255 / .3); color: var(--white); }
+
+/* ---------- header ---------- */
+.skip-link { position: fixed; left: var(--gutter); top: -80px; z-index: 60; padding: 12px 18px; background: var(--white); color: var(--black); }
+.skip-link:focus { top: 12px; }
+/* Two readable header skins follow the scene. Content uses dark navigation. */
+.top { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px var(--gutter); color: var(--white); transition: background .2s ease; }
+.hero-isolated:not(.has-scrolled) .top { color: var(--black); }
+.has-scrolled .top { background: rgb(17 19 16 / .96); color: var(--white); }
+.hero-isolated .top { color: var(--black); background: rgb(200 160 70 / .96); }
+.hero-isolated.has-scrolled .top { color: var(--black); }
+.past-hero .top, .past-hero.hero-isolated .top { color: var(--white); background: rgb(17 19 16 / .96); }
+.menu-open .top { color: var(--white); }
+.mark { font: 800 21px/1.1 var(--display); letter-spacing: -.01em; text-decoration: none; }
+.top nav { display: flex; align-items: center; gap: clamp(14px, 1.7vw, 28px); }
+.top nav a { padding: 10px 0; font-size: 16px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.top nav a:hover, .top nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .4em; text-decoration-thickness: 2px; }
+
+/* Meeting the chapter is the primary action. Its colors change together. */
+.top nav a.nav-cta {
+    min-height: 40px;
+    padding: 0 20px;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 700;
+    text-decoration: none;
+}
+.top nav a.nav-cta:hover,
+.top nav a.nav-cta[aria-current="page"] { background: var(--white); color: var(--black); }
+.hero-isolated:not(.past-hero) .top nav a.nav-cta { background: var(--black); color: var(--white); }
+.menu-open .top { background: transparent; color: var(--white); }
+.menu-open.hero-isolated .top, .menu-open.past-hero .top { background: transparent; color: var(--white); }
+.menu-open.hero-isolated .top nav a.nav-cta { background: var(--gold); color: var(--black); }
+.menu-button { display: none; }
+
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 48px; padding: 44px var(--gutter); background: var(--black); color: var(--white); font-size: 16px; }
+footer a { text-underline-offset: .25em; }
+.footer-identity img { width: 200px; height: auto; margin-bottom: 20px; }
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 1080px) {
+    .menu-button { display: block; position: relative; z-index: 2; min-height: 44px; padding: 0 4px; border: 0; background: none; color: inherit; font: 700 18px var(--body); cursor: pointer; }
+    .mark { position: relative; z-index: 2; }
+    .top nav { position: fixed; inset: 0; z-index: 1; flex-direction: column; justify-content: center; align-items: flex-start; gap: 0; padding: 88px var(--gutter) 28px; background: var(--black); overflow-y: auto; visibility: hidden; }
+    .top nav a { padding: 7px 0; font: 800 clamp(28px, 5.4svh, 44px)/1.15 var(--display); }
+    .top nav a.nav-cta { margin-top: 24px; padding: 0 28px; min-height: 56px; background: var(--gold); color: var(--black); font-size: 20px; }
+    .menu-open .top nav { visibility: visible; }
+    .menu-open, .menu-open body { overflow: hidden; }
+    html:not(.js) .top { position: relative; background: var(--black); flex-wrap: wrap; }
+    html:not(.js) .menu-button { display: none; }
+    html:not(.js) .top nav { position: static; visibility: visible; flex-direction: row; flex-wrap: wrap; padding: 0; gap: 12px 22px; }
+    html:not(.js) .top nav a { font: 500 16px/1.4 var(--body); }
+    html:not(.js) .top nav a.nav-cta { margin-top: 0; min-height: 44px; }
+}
+@media (max-width: 760px) {
+    .mark { font-size: clamp(16px, 4.9vw, 19px); white-space: nowrap; }
+}
+@media (max-width: 360px) {
+    .top { gap: 12px; }
+    .mark { min-width: 0; max-width: calc(100% - 72px); white-space: normal; text-wrap: balance; }
+    .menu-button { flex-shrink: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Real photographs. Carries width/height in the markup so the box is reserved
+   before the image loads. Shares a shape with .holder so one can replace the
+   other with no other change. */
+.shot { display: block; width: 100%; height: auto; object-fit: cover; }
+section[id], article[id] { scroll-margin-top: 100px; }
+h1[id], h2[id], h3[id], main[id] { scroll-margin-top: 110px; }
+::selection { background: var(--gold); color: var(--black); }
+.chapter-prop { display: block; width: 180px; height: auto; pointer-events: none; user-select: none; transform: translateY(calc((.5 - var(--scene,.5)) * 28px)) rotate(calc(-5deg + var(--scene,.5) * 8deg)); }
+@media (prefers-reduced-motion: reduce) { .chapter-prop { transform: none; } }

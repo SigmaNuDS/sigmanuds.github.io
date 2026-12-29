@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "src": "images/formal26.jpeg",
+      "originalWidth": 4032,
+      "originalHeight": 3024,
+      "originalBytes": 2598045,
+      "originalSha256": "360205befb30c9f6035012dd65d016a2528b07a0c4f8bf4de3e053820fce8237",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/formal26-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 39616
+        },
+        {
+          "path": "images/optimized/formal26-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 131794
+        },
+        {
+          "path": "images/optimized/formal26-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 258526
+        }
+      ]
+    },
+    {
+      "src": "images/chapter-cookout.webp",
+      "originalWidth": 1600,
+      "originalHeight": 1200,
+      "originalBytes": 322568,
+      "originalSha256": "5e1b2817031a921f749bd6ce0294432298fd45fe8ba1f7282ab9ee3bb03d813c",
+      "format": "WEBP",
+      "quality": 85,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-cookout-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 75674
+        },
+        {
+          "path": "images/optimized/chapter-cookout-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 209530
+        }
+      ]
+    },
+    {
+      "src": "images/chapter-quad-return.webp",
+      "originalWidth": 1600,
+      "originalHeight": 933,
+      "originalBytes": 199638,
+      "originalSha256": "fb129c7fb2ee430623241e71832933dec03615da67a2d8e1b00fa513b2ea32a9",
+      "format": "WEBP",
+      "quality": 85,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-quad-return-640.webp",
+          "width": 640,
+          "height": 373,
+          "bytes": 65484
+        },
+        {
+          "path": "images/optimized/chapter-quad-return-1200.webp",
+          "width": 1200,
+          "height": 700,
+          "bytes": 150598
+        }
+      ]
+    },
+    {
+      "src": "images/carnival2026.jpg",
+      "originalWidth": 1440,
+      "originalHeight": 964,
+      "originalBytes": 178176,
+      "originalSha256": "a896da1d1d285f3d1c01d2444632e37a0eedf87125c725d688a9e95e9ef373a5",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/carnival2026-640.webp",
+          "width": 640,
+          "height": 428,
+          "bytes": 57674
+        },
+        {
+          "path": "images/optimized/carnival2026-1200.webp",
+          "width": 1200,
+          "height": 803,
+          "bytes": 152394
+        }
+      ]
+    },
+    {
+      "src": "images/props/chapter-letters.png",
+      "originalWidth": 1426,
+      "originalHeight": 1103,
+      "originalBytes": 1429000,
+      "originalSha256": "874e1704edd37f8382714d37c46926ac8484956a12a646920ded9ac26ea45610",
+      "format": "WEBP",
+      "quality": 87,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-letters-320.webp",
+          "width": 320,
+          "height": 248,
+          "bytes": 24812
+        },
+        {
+          "path": "images/optimized/chapter-letters-640.webp",
+          "width": 640,
+          "height": 495,
+          "bytes": 59896
+        }
+      ]
+    },
+    {
+      "src": "images/props/house-neon-sign.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 2627228,
+      "originalSha256": "9c27c18f398ce679588cd14417a56757f73d6155c30e49c31bcef026cf8e72ff",
+      "format": "WEBP",
+      "quality": 87,
+      "variants": [
+        {
+          "path": "images/optimized/house-neon-sign-320.webp",
+          "width": 320,
+          "height": 160,
+          "bytes": 24172
+        },
+        {
+          "path": "images/optimized/house-neon-sign-640.webp",
+          "width": 640,
+          "height": 320,
+          "bytes": 77282
+        }
+      ]
+    },
+    {
+      "src": "images/chapter-2026-buggy-practice.jpg",
+      "originalWidth": 5184,
+      "originalHeight": 3888,
+      "originalBytes": 8189042,
+      "originalSha256": "c94331fe79a5e8aeaafda32bca91636870035bfc957b4defc960a7b7ad06b0f3",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-2026-buggy-practice-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 45574
+        },
+        {
+          "path": "images/optimized/chapter-2026-buggy-practice-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 139578
+        },
+        {
+          "path": "images/optimized/chapter-2026-buggy-practice-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 256890
+        }
+      ]
+    },
+    {
+      "src": "images/chapter-2026-greek-sing-brothers.jpg",
+      "originalWidth": 2880,
+      "originalHeight": 2160,
+      "originalBytes": 1785946,
+      "originalSha256": "d59da261e30892f27606ace36c918a06f59e853b0b6fa1e9230ea7a66d7deb14",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-brothers-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 51088
+        },
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-brothers-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 142246
+        },
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-brothers-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 274844
+        }
+      ]
+    },
+    {
+      "src": "images/chapter-2026-greek-sing-performance.jpg",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 4932958,
+      "originalSha256": "2f02e65b5d7a4a581f83e5bb554afa556ba030c013a8257dfc7d99407e9fdc94",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-performance-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16364
+        },
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-performance-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 43774
+        },
+        {
+          "path": "images/optimized/chapter-2026-greek-sing-performance-1440.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 76256
+        }
+      ]
+    },
+    {
+      "src": "images/officers/joshwang.png",
+      "originalWidth": 576,
+      "originalHeight": 576,
+      "originalBytes": 396768,
+      "originalSha256": "d98aa72ddaa495e61201efbb017b337accfe20ac53bb02255e1495c09116d4e5",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/joshwang-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 22990
+        },
+        {
+          "path": "images/optimized/joshwang-576.webp",
+          "width": 576,
+          "height": 576,
+          "bytes": 29992
+        }
+      ]
+    },
+    {
+      "src": "images/officers/mikejoyce.png",
+      "originalWidth": 1079,
+      "originalHeight": 1218,
+      "originalBytes": 2023723,
+      "originalSha256": "9c0a25bdd7f4712507db49728a02985c7b6942b6c10015f359e6e1e66448b5df",
+      "format": "WEBP",
+      "quality": 86,
+      "variants": [
+        {
+          "path": "images/optimized/mikejoyce-480.webp",
+          "width": 480,
+          "height": 542,
+          "bytes": 58058
+        },
+        {
+          "path": "images/optimized/mikejoyce-768.webp",
+          "width": 768,
+          "height": 867,
+          "bytes": 109818
+        }
+      ]
+    },
+    {
+      "src": "images/companies/bcg.png",
+      "originalWidth": 3232,
+      "originalHeight": 1308,
+      "originalBytes": 64692,
+      "originalSha256": "a9164f8f52840278b0721df192a5b6fbe6fc8009243418d72dc2541031cbf032",
+      "format": "PNG",
+      "quality": null,
+      "variants": [
+        {
+          "path": "images/optimized/bcg-640.png",
+          "width": 640,
+          "height": 259,
+          "bytes": 27347
+        }
+      ]
+    },
+    {
+      "src": "images/companies/one-robot.png",
+      "originalWidth": 1024,
+      "originalHeight": 1024,
+      "originalBytes": 415523,
+      "originalSha256": "b27cf1d346668bc3a46b0b2fc2da68d02d0b7ee843734333cadd36fd66e2420b",
+      "format": "PNG",
+      "quality": null,
+      "variants": [
+        {
+          "path": "images/optimized/one-robot-320.png",
+          "width": 320,
+          "height": 320,
+          "bytes": 9019
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "originalBytes": 25163307,
+    "allVariantBytes": 2631290,
+    "allVariantsBytesSaved": 22532017,
+    "largestVariantBytes": 1692392,
+    "largestVariantsBytesSaved": 23470915
+  },
+  "natural": {
+    "images/alumni-award.webp": [
+      900,
+      900
+    ],
+    "images/alumswithfood.jpg": [
+      4080,
+      3072
+    ],
+    "images/alumswithfood_2.jpg": [
+      4032,
+      3024
+    ],
+    "images/buggy-driver.webp": [
+      1200,
+      800
+    ],
+    "images/buggy-push.webp": [
+      1000,
+      750
+    ],
+    "images/buggy-race.webp": [
+      1500,
+      958
+    ],
+    "images/buggy-trophy.webp": [
+      900,
+      897
+    ],
+    "images/carnival2026.jpg": [
+      1440,
+      964
+    ],
+    "images/chapter-2026-buggy-practice.jpg": [
+      5184,
+      3888
+    ],
+    "images/chapter-2026-greek-sing-brothers.jpg": [
+      2880,
+      2160
+    ],
+    "images/chapter-2026-greek-sing-performance.jpg": [
+      6000,
+      4000
+    ],
+    "images/chapter-cookout.webp": [
+      1600,
+      1200
+    ],
+    "images/chapter-quad-return.webp": [
+      1600,
+      933
+    ],
+    "images/fall-class.webp": [
+      799,
+      600
+    ],
+    "images/formal26.jpeg": [
+      4032,
+      3024
+    ],
+    "images/formal26_2.jpeg": [
+      600,
+      400
+    ],
+    "images/fsl-awards.webp": [
+      899,
+      676
+    ],
+    "images/grad-2023.webp": [
+      1200,
+      824
+    ],
+    "images/grad-crest.webp": [
+      900,
+      675
+    ],
+    "images/grad-lawn.webp": [
+      1200,
+      800
+    ],
+    "images/grad-sendoff.webp": [
+      1200,
+      800
+    ],
+    "images/greeksing26s.jpg": [
+      720,
+      480
+    ],
+    "images/gs-cinderella-1.webp": [
+      900,
+      676
+    ],
+    "images/gs-cinderella-2.webp": [
+      900,
+      674
+    ],
+    "images/gs-cinderella-3.webp": [
+      900,
+      674
+    ],
+    "images/gs-cinderella-4.webp": [
+      900,
+      674
+    ],
+    "images/house-neon.webp": [
+      1200,
+      900
+    ],
+    "images/initiation.webp": [
+      900,
+      675
+    ],
+    "images/knight-cutout.webp": [
+      1280,
+      720
+    ],
+    "images/knight-wide.jpg": [
+      3072,
+      768
+    ],
+    "images/officers/joshwang.png": [
+      576,
+      576
+    ],
+    "images/officers/mikejoyce.png": [
+      1079,
+      1218
+    ],
+    "images/archive/1953.webp": [
+      620,
+      499
+    ],
+    "images/archive/1956.webp": [
+      619,
+      478
+    ],
+    "images/archive/1959.webp": [
+      620,
+      498
+    ],
+    "images/archive/1962.webp": [
+      619,
+      494
+    ],
+    "images/archive/1965.webp": [
+      619,
+      494
+    ],
+    "images/archive/1968.webp": [
+      619,
+      494
+    ],
+    "images/archive/1970.webp": [
+      619,
+      498
+    ],
+    "images/archive/1971.webp": [
+      620,
+      477
+    ],
+    "images/archive/1975.webp": [
+      619,
+      476
+    ],
+    "images/archive/1979.webp": [
+      620,
+      480
+    ],
+    "images/archive/1981.webp": [
+      620,
+      514
+    ],
+    "images/archive/1985.webp": [
+      619,
+      462
+    ],
+    "images/archive/1989.webp": [
+      619,
+      460
+    ],
+    "images/archive/1993.webp": [
+      620,
+      485
+    ],
+    "images/archive/1997.webp": [
+      620,
+      480
+    ],
+    "images/archive/2002.webp": [
+      620,
+      474
+    ],
+    "images/companies/accenture.png": [
+      200,
+      53
+    ],
+    "images/companies/andrei-lgnd.png": [
+      532,
+      256
+    ],
+    "images/companies/asymbl.webp": [
+      189,
+      48
+    ],
+    "images/companies/bank-of-america.png": [
+      360,
+      36
+    ],
+    "images/companies/bcg.png": [
+      3232,
+      1308
+    ],
+    "images/companies/cmu-lti.png": [
+      792,
+      223
+    ],
+    "images/companies/cmu-ri.png": [
+      220,
+      220
+    ],
+    "images/companies/connecticut-green-bank.png": [
+      768,
+      158
+    ],
+    "images/companies/critical-path-advisors.png": [
+      600,
+      188
+    ],
+    "images/companies/cvp.png": [
+      256,
+      256
+    ],
+    "images/companies/ecs.png": [
+      288,
+      288
+    ],
+    "images/companies/ey.png": [
+      171,
+      200
+    ],
+    "images/companies/fehr-peers.png": [
+      319,
+      75
+    ],
+    "images/companies/gm-financial.png": [
+      900,
+      238
+    ],
+    "images/companies/gsk.png": [
+      106,
+      33
+    ],
+    "images/companies/loudoun-community-cat-coalition.png": [
+      750,
+      379
+    ],
+    "images/companies/meltzer-lippe.png": [
+      768,
+      256
+    ],
+    "images/companies/mit-lincoln.png": [
+      1000,
+      98
+    ],
+    "images/companies/one-robot.png": [
+      1024,
+      1024
+    ],
+    "images/companies/pa-game.png": [
+      1000,
+      163
+    ],
+    "images/companies/philadelphia-da.png": [
+      700,
+      500
+    ],
+    "images/companies/pnc.png": [
+      600,
+      180
+    ],
+    "images/companies/quantum-theatre.png": [
+      600,
+      100
+    ],
+    "images/companies/sprout-social.png": [
+      368,
+      74
+    ],
+    "images/companies/sweep360.png": [
+      316,
+      316
+    ],
+    "images/companies/texas-am.png": [
+      500,
+      112
+    ],
+    "images/companies/transitions-lifecare.png": [
+      600,
+      244
+    ],
+    "images/companies/tucker-arensberg.png": [
+      224,
+      40
+    ],
+    "images/companies/us-air-force.png": [
+      103,
+      80
+    ],
+    "images/companies/voleon.png": [
+      300,
+      140
+    ]
+  }
+}

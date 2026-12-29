@@ -1,98 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
-
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Sigma Nu CMU</title>
-        <link rel="icon" type="image/x-icon" href="images/logos-badge.png">
-        <link rel="stylesheet" href="css/style.css">
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Delta Sigma of Sigma Nu at Carnegie Mellon</title>
+        <meta name="description" content="Delta Sigma chapter of Sigma Nu at Carnegie Mellon University. Meet the brothers, build with ESP Racing, take the stage at Greek Sing, and visit us at 1085 Morewood.">
+        <meta name="theme-color" content="#000000">
+        <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="images/knight-cutout.webp" as="image">
+        <link rel="preload" href="images/knight-wide.jpg" as="image">
+        <link rel="stylesheet" href="css/base.css?v=57a2faa2">
+        <link rel="stylesheet" href="css/home.css?v=b857573b">
+        <script>
+            /* Decide before first paint whether to show the loading screen:
+               on every arrival and refresh, but not when someone clicks back to Home
+               from another page of this site. */
+            document.documentElement.classList.add("js");
+            if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("scrolls");
+            (function () {
+                if (matchMedia("(prefers-reduced-motion: reduce)").matches || location.hash) return;
+                var nav = performance.getEntriesByType("navigation")[0];
+                var inside = document.referrer.indexOf(location.origin + "/") === 0;
+                if (inside && !(nav && nav.type === "reload")) return;
+                var root = document.documentElement;
+                root.classList.add("loading");
+                /* Safety net: never trap anyone behind the loading screen. */
+                window.loaderSafety = setTimeout(function () {
+                    root.classList.remove("loading", "opening");
+                    var page = document.getElementById("page");
+                    if (page) page.inert = false;
+                }, 4000);
+            })();
+        </script>
     </head>
-
     <body>
-
-        <div class="title">
-            <img src="images/logos-coat-of-arms.png" class="logo">
-            <h1 class="cmu-title">Carnegie Mellon Univerity</h1>
-            <h1 class="signu-title">Sigma Nu</h1>
-            <h1 class="chapter-title">Delta Sigma Chapter</h1>
-        </div>
-
-
-        <div class="who">
-            <h1 class="who-title">WHO WE ARE</h1>
-            <div class="who-div">
-            In 1869, inspired by a vision of a fraternity grounded in love, honor, and truth, James Frank Hopkins and a group of courageous men founded Sigma Nu at Virginia Military Institute. They sought to create a brotherhood that would provide not only friendship but also support for personal and moral growth. With a strong commitment to academic excellence and leadership, Sigma Nu quickly expanded its reach, establishing chapters across the nation and becoming the first national fraternity with a presence in Canada. Today, Sigma Nu continues to thrive as a testament to its founders' dedication, fostering the development of its members and making a positive impact on campuses and communities worldwide.
+        <!-- LOADING SCREEN
+             Each .holder is one photo. It pops up when the counter reaches its data-year,
+             so keep them in date order. Add or delete lines freely. To use a real photo, put an <img> inside it:
+             <div class="holder gold" data-year="1999" style="..."><img src="images/1999.jpg" alt=""></div>
+             Small files are enough here: about 600px wide.
+             The last photo is copied from the hero automatically. -->
+        <div class="loader" id="loader" role="region" aria-label="Chapter photo introduction">
+            <div class="pile" aria-hidden="true">
+                <div class="holder ash" data-year="1953" style="--x:29;--y:62;--w:16;--r:3/4"><img width="620" height="499" style="--native-width:620px;" src="images/archive/1953.webp" alt="The chapter composite for 1953"></div>
+                <div class="holder ash" data-year="1956" style="--x:13;--y:75;--w:14;--r:4/5"><img width="619" height="478" style="--native-width:619px;" src="images/archive/1956.webp" alt="The chapter composite for 1956"></div>
+                <div class="holder ash" data-year="1959" style="--x:1;--y:48;--w:16;--r:3/4"><img width="620" height="498" style="--native-width:620px;" src="images/archive/1959.webp" alt="The chapter composite for 1959"></div>
+                <div class="holder ash" data-year="1962" style="--x:69;--y:46;--w:15;--r:3/4"><img width="619" height="494" style="--native-width:619px;" src="images/archive/1962.webp" alt="The chapter composite for 1962"></div>
+                <div class="holder ash" data-year="1965" style="--x:78;--y:2;--w:12;--r:1/1"><img width="619" height="494" style="--native-width:619px;" src="images/archive/1965.webp" alt="The chapter composite for 1965"></div>
+                <div class="holder ash" data-year="1968" style="--x:48;--y:-3;--w:16;--r:3/4"><img width="619" height="494" style="--native-width:619px;" src="images/archive/1968.webp" alt="The chapter composite for 1968"></div>
+                <div class="holder ash" data-year="1970" style="--x:11;--y:44;--w:17;--r:4/3"><img width="619" height="498" style="--native-width:619px;" src="images/archive/1970.webp" alt="The chapter composite for 1970"></div>
+                <div class="holder stone" data-year="1971" style="--x:-1;--y:72;--w:12;--r:3/4"><img width="620" height="477" style="--native-width:620px;" src="images/archive/1971.webp" alt="The chapter composite for 1971"></div>
+                <div class="holder stone" data-year="1975" style="--x:55;--y:53;--w:16;--r:4/5"><img width="619" height="476" style="--native-width:619px;" src="images/archive/1975.webp" alt="The chapter composite for 1975"></div>
+                <div class="holder stone" data-year="1979" style="--x:12;--y:60;--w:22;--r:4/3"><img width="620" height="480" style="--native-width:620px;" src="images/archive/1979.webp" alt="The chapter composite for 1979"></div>
+                <div class="holder gold" data-year="1981" style="--x:85;--y:51;--w:16;--r:1/1"><img width="620" height="514" style="--native-width:620px;" src="images/archive/1981.webp" alt="The chapter composite for 1981"></div>
+                <div class="holder straw" data-year="1985" style="--x:54;--y:23;--w:12;--r:1/1"><img width="619" height="462" style="--native-width:619px;" src="images/archive/1985.webp" alt="The chapter composite for 1985"></div>
+                <div class="holder gold" data-year="1989" style="--x:87;--y:73;--w:17;--r:3/2"><img width="619" height="460" style="--native-width:619px;" src="images/archive/1989.webp" alt="The chapter composite for 1989"></div>
+                <div class="holder stone" data-year="1993" style="--x:18;--y:78;--w:13;--r:1/1"><img width="620" height="485" style="--native-width:620px;" src="images/archive/1993.webp" alt="The chapter composite for 1993"></div>
+                <div class="holder gold" data-year="1997" style="--x:8;--y:29;--w:12;--r:3/4"><img width="620" height="480" style="--native-width:620px;" src="images/archive/1997.webp" alt="The chapter composite for 1997"></div>
+                <div class="holder straw" data-year="2002" style="--x:65;--y:79;--w:19;--r:3/2"><img width="620" height="474" style="--native-width:620px;" src="images/archive/2002.webp" alt="The chapter composite for 2002"></div>
+                <div class="holder stone" data-year="2024" style="--x:63;--y:27;--w:15;--r:1/1"><img width="1600" height="933" srcset="images/optimized/chapter-quad-return-640.webp 640w, images/optimized/chapter-quad-return-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" src="images/optimized/chapter-quad-return-640.webp" alt=""></div>
+                <div class="holder gold" data-year="2025" style="--x:36;--y:8;--w:24;--r:4/3"><img width="799" height="600" style="--native-width:799px;" src="images/fall-class.webp" alt=""></div>
+                <div class="holder gold" data-year="2026" style="--x:8;--y:12;--w:24;--r:3/2"><img width="4032" height="3024" srcset="images/optimized/formal26-480.webp 480w, images/optimized/formal26-960.webp 960w, images/optimized/formal26-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" src="images/optimized/formal26-960.webp" alt=""></div>
+                <div class="holder gold" data-year="2026" style="--x:58;--y:46;--w:23;--r:3/2"><img width="6000" height="4000" srcset="images/optimized/chapter-2026-greek-sing-performance-480.webp 480w, images/optimized/chapter-2026-greek-sing-performance-960.webp 960w, images/optimized/chapter-2026-greek-sing-performance-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" style="--native-width:6000px;" src="images/optimized/chapter-2026-greek-sing-performance-960.webp" alt=""></div>
+            </div>
+            <div class="opener" id="opener" aria-hidden="true"></div>
+            <div class="loader-bar">
+                <p class="loader-year" id="year" aria-hidden="true">1916</p>
+                <p class="loader-word" role="status">Delta Sigma, since 1916</p>
+                <button type="button" class="loader-skip" id="skip">Skip</button>
+                <div class="loader-track" aria-hidden="true"><i id="track"></i></div>
             </div>
         </div>
 
+        <div id="page">
+            <a class="skip-link" href="#chapter">Skip to content</a>
+            <header class="top">
+                <a class="mark" href="index.html">Delta Sigma of Sigma Nu</a>
+                <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+                <nav id="menu" aria-label="Main">
+                    <a href="brotherhood.html">Chapter life</a>
+                    <a href="traditions.html">Experiences</a>
+                    <a href="career.html">Careers</a>
+                    <a href="news.html">News</a>
+                    <a class="button nav-cta" href="rush.html">Meet us</a>
+                </nav>
+            </header>
 
-        <div class="creed">
-            <h1 class="creed-title">OUR CREED</h1>
+            <main id="main">
+                <!-- Photos load, the full landscape opens, the words arrive on
+                     scroll, then the landscape gives way to the knight on gold. -->
+                <section class="hero" id="hero" aria-label="Love, Honor and Truth. Sigma Nu at Carnegie Mellon.">
+                    <div class="stage">
+                        <div class="hero-media" id="hero-media" aria-hidden="true">
+                            <div class="land"><img width="3072" height="768" style="--native-width:3072px;" class="panorama" src="images/knight-wide.jpg" alt="" fetchpriority="high"></div>
+                            <img width="1280" height="720" style="--native-width:1280px;" class="character" src="images/knight-cutout.webp" alt="">
+                        </div>
+                        <p class="hero-location">Sigma Nu at Carnegie Mellon
+                            <a href="#visit">1085 Morewood Ave &middot; Greek Quad</a>
+                        </p>
+                        <h1><span>Love.</span> <span>Honor.</span> <span>Truth.</span></h1>
+                        <p class="scroll-cue" aria-hidden="true">Scroll to explore</p>
+                        <div class="hero-foot">
+                            <p>Delta Sigma at Carnegie Mellon.</p>
+                            <a class="button" href="rush.html">Meet the brothers</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="chapter-intro" id="chapter" aria-labelledby="chapter-title">
+                    <h2 id="chapter-title" data-reveal>This is Sigma Nu.</h2>
+                    <div data-reveal>
+                        <p>We&rsquo;re the Delta Sigma chapter of Sigma Nu at Carnegie Mellon. Come by 1085 Morewood, meet the brothers and see what we&rsquo;re up to.</p>
+                        <a class="text-link" href="rush.html">See how to join</a>
+                    </div>
+                </section>
+
+                <section class="people" aria-labelledby="people-title">
+                    <div class="section-head" data-reveal>
+                        <h2 id="people-title">Meet the brotherhood.</h2>
+                        <p>We spend time together over dinner, games and nights out. These are the guys we have fun with and count on.</p>
+                    </div>
+                    <div class="people-layout">
+                        <figure class="people-main" data-reveal>
+                            <img width="4032" height="3024" srcset="images/optimized/formal26-480.webp 480w, images/optimized/formal26-960.webp 960w, images/optimized/formal26-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" class="shot" src="images/optimized/formal26-960.webp" alt="Brothers dressed for formal, smiling and gathered around a chair together" loading="lazy">
+                            <figcaption>Chapter formal, 2026.</figcaption>
+                        </figure>
+                        <div class="people-detail" data-reveal>
+                            <img width="2880" height="2160" srcset="images/optimized/chapter-2026-greek-sing-brothers-480.webp 480w, images/optimized/chapter-2026-greek-sing-brothers-960.webp 960w, images/optimized/chapter-2026-greek-sing-brothers-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" style="--native-width:2880px;" class="shot" src="images/optimized/chapter-2026-greek-sing-brothers-960.webp" alt="Brothers smiling together at Greek Sing, March 2026" loading="lazy">
+                            <div><p>Come by during rush and get to know us.</p>
+                            <a class="text-link" href="brotherhood.html">Get to know the chapter</a></div>
+                        </div>
+                    </div>
+                    <div class="life-details" data-reveal>
+                        <div><h3>Chapter Retreat</h3><p>For Retreat, we head to rural Pennsylvania for a barbecue and games.</p></div>
+                        <div><h3>Formal</h3><p>Formals are a night out with the brothers and our guests.</p></div>
+                    </div>
+                </section>
+
+                <section class="experience" aria-labelledby="build-title" data-scene>
+                    <div class="scene-frame">
+                    <div class="scene-gallery">
+                    <figure class="scene-before">
+                        <img width="1500" height="958" style="--native-width:1500px;" class="shot" src="images/buggy-race.webp" alt="An ESP Racing buggy racing past a blurred crowd at Spring Carnival" loading="lazy">
+                        <figcaption>ESP Racing at Spring Carnival, 2023.</figcaption>
+                    </figure>
+                    <figure class="scene-after">
+                        <img width="900" height="897" style="--native-width:900px;" class="shot" src="images/buggy-trophy.webp" alt="ESP Racing celebrating fifth place together, holding the trophy and a teammate" loading="lazy">
+                        <figcaption>Celebrating fifth place, 2026.</figcaption>
+                    </figure>
+                    </div>
+                    <div class="experience-copy" data-reveal>
+                        <h2 id="build-title">ESP Racing.</h2>
+                        <p>We build and race buggies as ESP Racing. Brothers work on the buggies, train as pushers and take the driver&rsquo;s seat. Our men&rsquo;s team finished fifth at Sweepstakes in 2026.</p>
+                        <a class="text-link" href="buggy.html">Inside ESP Racing</a>
+                    </div>
+                                    </div>
+                </section>
+
+                <section class="experience experience-stage" aria-labelledby="stage-title" data-scene>
+                    <div class="scene-frame">
+                    <div class="scene-gallery">
+                    <figure class="scene-before">
+                        <img width="6000" height="4000" srcset="images/optimized/chapter-2026-greek-sing-performance-480.webp 480w, images/optimized/chapter-2026-greek-sing-performance-960.webp 960w, images/optimized/chapter-2026-greek-sing-performance-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" style="--native-width:6000px;" class="shot" src="images/optimized/chapter-2026-greek-sing-performance-960.webp" alt="The Beauty and the Beast cast dancing onstage at Spring Greek Sing, March 2026" loading="lazy">
+                        <figcaption>Beauty and the Beast, Spring 2026. First place overall show.</figcaption>
+                    </figure>
+                    <figure class="scene-after">
+                        <img width="900" height="674" style="--native-width:900px;" class="shot" src="images/gs-cinderella-3.webp" alt="The cast of Cinderella performing together on the Greek Sing stage" loading="lazy">
+                        <figcaption>Cinderella with Alpha Chi Omega, Fall 2026.</figcaption>
+                    </figure>
+                    </div>
+                    <div class="experience-copy" data-reveal>
+                        <h2 id="stage-title">Greek Sing.</h2>
+                        <p>We put on musicals with other chapters and raise money through Greek Sing. In 2026, we performed Beauty and the Beast in the spring and Cinderella in the fall.</p>
+                        <a class="text-link" href="greek-sing.html">See what goes into Greek Sing</a>
+                    </div>
+                                    </div>
+                </section>
+
+                <section class="house" id="visit" aria-labelledby="house-title" data-scene>
+                    <div class="house-copy" data-reveal>
+                        <h2 id="house-title">1085 Morewood.</h2>
+                        <address><b>1085 Morewood Avenue</b><br>Pittsburgh, PA &middot; Carnegie Mellon&rsquo;s Greek Quad</address>
+                        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=1085+Morewood+Avenue+Pittsburgh+PA">Get directions</a>
+                        <a class="text-link" href="mailto:sigmanucmu@gmail.com?subject=Visiting%20Sigma%20Nu">Arrange a visit</a>
+                    </div>
+                    <figure data-reveal>
+                        <img width="1600" height="933" srcset="images/optimized/chapter-quad-return-640.webp 640w, images/optimized/chapter-quad-return-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 44vw, 720px" class="shot" src="images/optimized/chapter-quad-return-640.webp" alt="Brothers, alumni and guests on the house patio, gathered around large gold Sigma Nu letters" loading="lazy">
+                        <figcaption>Back on the Greek Quad at 1085 Morewood, 2024.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="next" aria-labelledby="next-title">
+                    <figure data-reveal>
+                        <img width="1200" height="800" style="--native-width:1200px;" class="shot" src="images/grad-sendoff.webp" alt="The Class of 2024 together in graduation stoles outside a carved stone doorway" loading="lazy">
+                        <figcaption>The Class of 2024 at senior send-off.</figcaption>
+                    </figure>
+                    <div class="next-copy" data-reveal>
+                        <h2 id="next-title">Careers.</h2>
+                        <p>Our brothers and alumni have worked at Jane Street, Google, SpaceX and BlackRock, among many others.</p>
+                        <p>More than fifty alumni came back for Carnival in 2026. Alumni still help with the house and buggy, too.</p>
+                        <div class="next-links"><a class="text-link" href="career.html">See placements</a><a class="text-link" href="scholarship.html">Academics here</a></div>
+                    </div>
+                </section>
+
+                <section class="chapter-news compact-news" aria-labelledby="news-title">
+                    <div class="section-head" data-reveal>
+                        <h2 id="news-title">Chapter news.</h2>
+                        <a class="text-link" href="news.html">All chapter news</a>
+                    </div>
+                    <div class="news-list">
+                        <!-- HOME_NEWS_START -->
+                        <article class="news-item" data-reveal>
+                            <img src="images/gs-cinderella-1.webp" alt="The Prince and Cinderella performing together on the Greek Sing stage" width="900" height="676" loading="lazy">
+                            <time datetime="2026-10-26">October 26, 2026</time>
+                            <h3><a href="news.html#cinderella-2026">Cinderella takes second in philanthropy</a></h3>
+                            <p>We performed Cinderella with Alpha Chi Omega at Fall Greek Sing and placed second in philanthropy.</p>
+                        </article>
+                        <article class="news-item" data-reveal>
+                            <img src="images/buggy-trophy.webp" alt="ESP Racing celebrating with the fifth-place trophy and holding up a teammate" width="900" height="897" loading="lazy">
+                            <time datetime="2026-04-16">April 16, 2026</time>
+                            <h3><a href="news.html#esp-2026">ESP Racing brings home fifth place</a></h3>
+                            <p>The men’s buggy team finished fifth at Sweepstakes in 2026, its first men’s placing since 2022.</p>
+                        </article>
+                        <!-- HOME_NEWS_END -->
+                    </div>
+                </section>
+
+                <section class="join" aria-labelledby="join-title" data-scene>
+                    <div class="join-heading" data-reveal><h2 id="join-title">Rush Spring 2027.</h2><img width="1426" height="1103" srcset="images/optimized/chapter-letters-320.webp 320w, images/optimized/chapter-letters-640.webp 640w" sizes="(max-width: 760px) 140px, 200px" class="chapter-prop letters-prop" src="images/optimized/chapter-letters-320.webp" alt="" aria-hidden="true" loading="lazy"></div>
+                    <div class="join-copy" data-reveal>
+                        <p>More info TBD. In the meantime, get in touch to meet the brothers and visit us at 1085 Morewood on the Greek Quad.</p>
+                        <a class="button" href="rush.html">Meet the brothers</a>
+                        <p class="join-address">1085 Morewood Ave &middot; Greek Quad<br><a href="mailto:sigmanucmu@gmail.com">sigmanucmu@gmail.com</a><br><a href="https://www.instagram.com/sigmanucmu/">@sigmanucmu</a></p>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <p class="footer-identity"><img src="images/objects/sigma-nu-wordmark-light.png" width="606" height="98" alt="Sigma Nu Fraternity" loading="lazy"><b>Delta Sigma Chapter</b><br>1085 Morewood Ave, Pittsburgh, PA</p>
+                <p><a href="mailto:sigmanucmu@gmail.com">sigmanucmu@gmail.com</a><br><a href="https://www.instagram.com/sigmanucmu/">@sigmanucmu</a></p>
+                <p><a href="values.html">Our values</a> &middot; <a href="leadership.html">Leadership</a><br><a href="history.html">History &amp; archive</a> &middot; <a href="donate.html">Give to the chapter</a></p>
+                <p>Delta Sigma of Sigma Nu, Inc. is a 501(c)(3) nonprofit organization.</p>
+            </footer>
         </div>
-
-
-        <div class="brotherhood">
-            <h1 class="brotherhood-title">BROTHERHOOD</h1>
-            <div class="brotherhood-div">
-            Brotherhood is the strong connection that members of our fraternity, Sigma Nu, establish with their fellow brothers. It is the shared experiences, camaraderie, and heartfelt conversations that contribute to making the years spent in college and as part of Sigma Nu some of the most memorable in a brother's life. From experiencing constant support and friendship to having a space where one can authentically express themselves, Sigma Nu cultivates a profound sense of belonging for all its members. This sense of belonging becomes evident as our brothers actively participate in a variety of campus activities—whether it's sharing meals, studying together, working out, or simply spending time in each other's company. This collective spirit defines Sigma Nu and shapes it into a distinctive and special fraternity!
-            </div>
-        </div>
-
-        <div class="buggy">
-            <h1 class="buggy-title">BUGGY</h1>
-            <div class="buggy-div">
-                Sigma Nu has participated in buggy since the first race in 1920, proudly contributing to the rich legacy of this exhilarating Carnegie Mellon University tradition. As one of the pioneering fraternities to take part in the early years of Buggy, Sigma Nu's dedication to the sport underscores their commitment to teamwork, innovation, and campus camaraderie. With a history spanning decades, their continued involvement in the buggy races showcases their enduring spirit and the enduring bonds forged through friendly competition and shared experiences on the racetrack.
-            </div>
-        </div>
-
-        <div class="recruitment">
-            <h1 class="recruitment-title">RECRUITMENT</h1>
-            <div class="recruitment-div">
-                Sigma Nu offers much more than just a typical fraternity experience; it's a crew of supportive brothers who constantly inspire one another to excel. Our welcoming house buzzes with genuine camaraderie, inside jokes that'll have you cracking up, and memories you'll treasure for life. Whether it's late-night runs to Pie Express, painting the fence at 3 am, or bonding over games of Smash Bros in the Zoo, these are the kind of traditions that make being a Sigma Nu brother awesome. Join us during recruitment and become part of the fun!
-            </div>
-        </div>
-
-        <div class="service">
-            <h1 class="service-title">SERVICE</h1>
-            <div class="service-div">
-                Sigma Nu's enduring commitment to service has been an integral part of our fraternity's identity from its very beginning. Throughout the years, we have upheld a proud tradition of making a positive impact on both our campus community and beyond. Our partnership with St. Jude Children's Research Hospital stands as a testament to our dedication to philanthropy and giving back. We support St. Jude's mission to advance research and provide compassionate care to children and families facing life-threatening illnesses though various fundraising events throughout the year such as Casignu, our annual casino night. Casignu is more than a good time—it's a testament to our commitment to championing causes that matter.
-            </div>
-        </div>
-
-
-        <div class="letter">
-            <h1 class="letter-title">LETTER FROM OUR PRESIDENT</h1>
-            <div class="letter-div">
-            Welcome to the Delta Sigma Chapter of Sigma Nu at Carnegie Mellon University! Established in 1916, our chapter holds a significant place in the history of Sigma Nu on this campus. As one of the founding groups for buggy in 1920, we have a proud tradition of participating in this exciting event, which we continue to do with great enthusiasm to this day.
-            <p>
-            At Delta Sigma, we are dedicated to upholding the values of brotherhood, scholarship, leadership, and personal growth that define Sigma Nu. Our brotherhood is built on strong bonds, mutual support, and shared experiences that create lifelong friendships and a sense of belonging within the fraternity.
-            <p>
-            We take great pride in being leaders both academically and socially. Our members are involved in a diverse range of activities on campus, from excelling in their studies to holding leadership positions in various student organizations. But it's not just about individual achievements; we believe in giving back to the community and making a positive impact. That's why our philanthropic events are dedicated to supporting St. Jude Children's Research Hospital, a cause we are passionate about and committed to.
-            <p>
-            Through our dedication to excellence and our close-knit brotherhood, we strive to foster an environment where members can grow personally and professionally. The experiences and values instilled during our time at Sigma Nu serve as a solid foundation for success in all aspects of life.
-            <p>
-            Being a brother of the Delta Sigma Chapter has been a transformative experience for me personally. The support and camaraderie I've found here have made my college years truly unforgettable. I am honored to be a part of this fraternity and to contribute to its legacy.
-            <p>
-            Fraternally,
-            <p>
-            Liam McDowell
-            </div>
-        </div>
-
-
-        <div class="contact">
-            <h1 class="contact-title">CONTACT US</h1>
-            <div class="letter-div">
-            <a href="https://www.instagram.com/sigmanucmu/">Instagram</a>
-            <p>
-            <a href="https://www.facebook.com/SigmaNuDS/">Facebook</a>
-            <p>
-            <a href="https://forms.gle/5oLVVAgJkss3bzPbA">Sign Up For Sigma Nu Rush</a>
-            <p>
-            <a href="https://forms.gle/EkC19UBEC8ZZ4Aoo7">Sign Up For Alumni Newsletter</a>
-            </div>
-        </div>
+        <script src="js/home.js?v=357ec128" onerror="document.documentElement.classList.remove('js','loading','opening','scrolls','motion-ready'); document.getElementById('page').inert = false;"></script>
     </body>
 </html>
